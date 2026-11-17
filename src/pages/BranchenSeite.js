@@ -52,7 +52,7 @@ const BranchenSeite = ({ daten: d }) => {
           url: 'https://www.mapsol.ch',
           telephone: '+41-76-310-15-12',
           email: 'contact@mapsol.ch',
-          address: { '@type': 'PostalAddress', addressLocality: 'Zürich', addressCountry: 'CH' },
+          address: { '@type': 'PostalAddress', addressLocality: 'Neftenbach', addressRegion: 'ZH', addressCountry: 'CH' },
         },
         areaServed: [
           { '@type': 'Country', name: 'Switzerland' },

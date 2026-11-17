@@ -44,12 +44,12 @@
     "titel": "Das kann bei Ihnen von selbst laufen",
     "text": "Jeder Ablauf wird auf Ihren Betrieb zugeschnitten. Diese Beispiele kommen in KMU besonders oft vor.",
     "liste": [
-      {"titel": "Belege automatisch erfassen", "text": "KI liest Betrag, Datum und Lieferant aus der Rechnung und legt den Beleg in Bexio ab. Sie prüfen und geben frei."},
+      {"titel": "Belege automatisch erfassen", "text": "KI liest Betrag, Datum und Lieferant aus der Rechnung und legt den Beleg in Bexio ab. Sie prüfen und geben frei.", "link": {"text": "Rechnungen automatisch auslesen", "pfad": "/rechnungen-automatisch-auslesen"}},
       {"titel": "E-Mails vorsortieren und beantworten", "text": "Wiederkehrende Anfragen bekommen einen fertigen Antwortentwurf. Gesendet wird erst, wenn Sie ihn freigeben."},
-      {"titel": "Anfragen direkt ins System", "text": "Was über die Website kommt, landet als Kontakt in Bexio oder Ihrem CRM, mit Bestätigung an den Kunden."},
+      {"titel": "Anfragen direkt ins System", "text": "Was über die Website kommt, landet als Kontakt in Bexio oder Ihrem CRM, mit Bestätigung an den Kunden. Fragen vorab beantwortet ein KI-Chatbot.", "link": {"text": "KI-Chatbot für die Website", "pfad": "/ki-chatbot-website"}},
       {"titel": "Offerten vorbereiten", "text": "Aus einer Anfrage mit klaren Angaben entsteht ein Offertenentwurf mit Ihren Positionen und Preisen."},
       {"titel": "Erinnerungen, die nicht vergessen werden", "text": "Termine, offene Rechnungen oder Service-Intervalle: Kunden bekommen rechtzeitig eine Mail oder SMS."},
-      {"titel": "Berichte auf Knopfdruck", "text": "Umsatz, offene Posten und neue Anfragen jeden Montag als kurze Übersicht im Postfach."}
+      {"titel": "Berichte auf Knopfdruck", "text": "Umsatz, offene Posten und neue Anfragen jeden Montag als kurze Übersicht im Postfach. Wo mehr nötig ist, entsteht ein eigenes Dashboard.", "link": {"text": "Software-Entwicklung für KMU", "pfad": "/software-entwicklung-kmu"}}
     ]
   },
   "flow": {
@@ -124,6 +124,7 @@
   ],
   "verwandt": [
     {"name": "KI-Automatisierung in Winterthur & Zürich", "pfad": "/ki-automatisierung-winterthur"},
+    {"name": "KI-Agentur Zürich", "pfad": "/ki-agentur-zuerich"},
     {"name": "Ratgeber: E-Mails mit KI beantworten", "pfad": "/ratgeber/e-mails-mit-ki-beantworten"},
     {"name": "Ratgeber: KI-Automatisierung für KMU", "pfad": "/ratgeber/ki-automatisierung-kmu"},
     {"name": "Ratgeber: Bexio automatisieren", "pfad": "/ratgeber/bexio-automatisieren"}

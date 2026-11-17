@@ -1,0 +1,131 @@
+{
+  "pfad": "/rechnungen-automatisch-auslesen",
+  "bild": {"id": "photo-1526628953301-3e589a6a8b74", "alt": "Bildschirm mit Kennzahlen und Diagrammen"},
+  "seo": {
+    "titel": "Rechnungen automatisch auslesen mit KI | MAPSOL",
+    "beschreibung": "Rechnungen und Belege mit KI auslesen: Lieferant, Datum, Betrag und MWST landen in Bexio, Abacus oder Excel. Sie prüfen und geben frei.",
+    "breadcrumb": "Rechnungen automatisch auslesen",
+    "serviceType": "Belegerfassung und Rechnungsverarbeitung mit KI"
+  },
+  "hero": {
+    "kicker": "Belege digitalisieren mit KI",
+    "titel": "Rechnungen automatisch auslesen.",
+    "akzent": "Sie prüfen nur noch und geben frei.",
+    "untertitel": "Lieferantenrechnungen kommen per Mail, als Scan oder als Handyfoto. Die KI liest Lieferant, Datum, Betrag und MWST aus und legt den Beleg in Bexio, Abacus oder einer Excel-Liste bereit. Gebucht wird erst, wenn Sie ihn freigegeben haben.",
+    "cta": "Kostenloses Erstgespräch",
+    "ctaKurz": "Erstgespräch",
+    "vorteile": ["Für Bexio, Abacus und Excel", "QR-Rechnung und MWST berücksichtigt", "Die Freigabe bleibt bei Ihnen"]
+  },
+  "laufband": {
+    "titel": "Was aus dem Beleg gelesen wird",
+    "eintraege": [
+      {"name": "Lieferant"}, {"name": "Rechnungsdatum"}, {"name": "Fälligkeit"}, {"name": "Betrag"},
+      {"name": "MWST-Satz und -Betrag"}, {"name": "MWST-Nummer"}, {"name": "IBAN oder QR-IBAN"}, {"name": "Referenz"}
+    ]
+  },
+  "probleme": {
+    "eyebrow": "Ausgangslage",
+    "titel": "Belege abtippen kostet mehr Zeit, als man denkt",
+    "text": "Jede Rechnung einzeln ist schnell erfasst. Aber sie kommen jeden Tag, auf verschiedenen Wegen, und am Monatsende liegt trotzdem ein Stapel da.",
+    "liste": [
+      {"titel": "Belege auf allen Kanälen", "text": "PDF im Postfach, Papier auf dem Pult, Foto vom Handy. Gesammelt wird von Hand."},
+      {"titel": "Tippfehler bei Beträgen und IBAN", "text": "Ein vertauschter Ziffernblock fällt oft erst auf, wenn die Zahlung zurückkommt."},
+      {"titel": "Der Stapel am Monatsende", "text": "Weil das Erfassen lästig ist, wird es aufgeschoben. Dann fehlt der Überblick über offene Rechnungen."},
+      {"titel": "Suchen statt finden", "text": "Wo liegt das PDF zur Buchung vom März? Ohne saubere Ablage beginnt die Suche."}
+    ]
+  },
+  "statement": {
+    "vorher": "Die KI liest.",
+    "akzent": "Sie entscheiden."
+  },
+  "leistungen": {
+    "eyebrow": "Was dazugehört",
+    "titel": "Vom Posteingang bis zum geprüften Beleg",
+    "text": "Ich richte den ganzen Weg ein, nicht nur das Auslesen.",
+    "liste": [
+      {"titel": "Ein Eingang für alle Belege", "text": "Eine eigene Mail-Adresse oder ein Ordner, in den PDFs, Scans und Handyfotos kommen. Alles landet an einem Ort."},
+      {"titel": "Auslesen mit KI", "text": "Lieferant, Datum, Fälligkeit, Betrag und MWST werden erkannt, auch bei Rechnungen mit ungewohntem Aufbau."},
+      {"titel": "QR-Rechnung direkt lesen", "text": "Der QR-Code enthält Konto, Betrag und Referenz bereits in fester Form. Diese Angaben werden aus dem Code gelesen statt aus dem Bild geschätzt."},
+      {"titel": "Plausibilität prüfen", "text": "Passen Netto, MWST und Total zusammen? Ist der Lieferant bekannt? Gab es den Beleg schon? Auffälligkeiten werden markiert."},
+      {"titel": "Übergabe an Bexio", "text": "Der Beleg wird samt PDF über die Schnittstelle von Bexio angelegt und wartet dort auf Ihre Freigabe.", "link": {"text": "Ratgeber: Bexio automatisieren", "pfad": "/ratgeber/bexio-automatisieren"}},
+      {"titel": "Abacus oder Excel", "text": "Für Abacus je nach Version über Schnittstelle oder Importdatei, für kleinere Betriebe auch als saubere Excel-Liste."}
+    ]
+  },
+  "flow": {
+    "eyebrow": "Ein Beleg auf seinem Weg",
+    "titel": "Was mit einer Rechnung passiert",
+    "text": "Unklare Fälle werden nicht stillschweigend verarbeitet, sondern landen bei Ihnen.",
+    "schritte": [
+      {"titel": "Beleg geht ein", "text": "Ein Lieferant schickt ein PDF, oder Sie fotografieren eine Quittung mit dem Handy."},
+      {"titel": "Angaben werden erkannt", "text": "Die KI liest die Felder aus, der QR-Code wird direkt ausgewertet."},
+      {"titel": "Abgleich", "text": "Die Angaben werden mit Ihrer Lieferantenliste und den bisherigen Belegen verglichen. Doppelte und unsichere Fälle werden markiert."},
+      {"titel": "Freigabe", "text": "Sie sehen Beleg und erkannte Angaben nebeneinander, korrigieren wenn nötig und geben frei."}
+    ],
+    "link": {"text": "Mehr zur KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"}
+  },
+  "ratgeber": {
+    "titel": "Belege mit KI auslesen: was in der Schweiz wichtig ist",
+    "abschnitte": [
+      {
+        "titel": "Warum der Mensch die Freigabe behält",
+        "text": [
+          "KI liest Rechnungen heute gut, aber nicht fehlerfrei. Unscharfe Scans, Gutschriften oder Rechnungen mit mehreren MWST-Sätzen sind typische Stolpersteine.",
+          "Die Verantwortung für Buchhaltung und MWST-Abrechnung bleibt bei Ihnen oder Ihrer Treuhand. Darum bereitet die KI nur vor. Felder, bei denen sie unsicher ist, werden markiert, und gebucht wird erst nach Ihrer Freigabe."
+        ]
+      },
+      {
+        "titel": "QR-Rechnung und MWST",
+        "text": [
+          "In der Schweiz ist die QR-Rechnung seit Oktober 2022 der Standard für Einzahlungsscheine. Ihr QR-Code enthält unter anderem IBAN oder QR-IBAN, Betrag, Währung und Referenz. Diese Angaben lassen sich zuverlässig direkt aus dem Code lesen.",
+          "Die MWST steht dagegen im Rechnungstext. Hier liest die KI Satz, Betrag und MWST-Nummer des Lieferanten aus und prüft, ob Netto, MWST und Total zusammenpassen."
+        ]
+      },
+      {
+        "titel": "Bexio, Abacus oder Excel",
+        "text": [
+          "Bexio bietet eine Schnittstelle, über die sich Belege mit PDF und erkannten Angaben anlegen lassen. Wie das konkret aussieht, beschreibt der [Ratgeber zu Bexio](/ratgeber/bexio-automatisieren).",
+          "Bei Abacus hängt der Weg von Version und Modulen ab. Das kläre ich mit Ihnen und allenfalls Ihrer Treuhand vor dem Start. Wer noch ohne Buchhaltungsprogramm arbeitet, bekommt eine übersichtliche Excel-Liste mit Link zum Beleg."
+        ]
+      },
+      {
+        "titel": "Datenschutz und Aufbewahrung",
+        "text": [
+          "Rechnungen enthalten Namen, Adressen und Kontodaten. Ich kläre mit Ihnen, wo die Belege verarbeitet werden, und wähle Dienste, die zum Schweizer Datenschutzgesetz passen. Das Original-PDF bleibt erhalten und wird mit dem Beleg abgelegt, damit die Aufbewahrungspflichten erfüllt bleiben."
+        ]
+      }
+    ]
+  },
+  "preis": {
+    "label": "Belegerfassung mit KI",
+    "betrag": "Fixpreis",
+    "text": "Nach dem kostenlosen Erstgespräch und einem Test mit Ihren eigenen Belegen bekommen Sie eine Offerte mit festem Preis.",
+    "inklusive": ["Test mit Ihren echten Belegen", "Eingang, Auslesen und Prüfung", "Anbindung an Bexio, Abacus oder Excel", "Einführung fürs Team", "Optional: Betreuung und Anpassungen"],
+    "cta": "Angebot anfragen"
+  },
+  "ablauf": [
+    {"titel": "Kostenloses Erstgespräch", "text": "Sie erzählen mir, wie Belege heute bei Ihnen ankommen und wohin sie müssen."},
+    {"titel": "Test mit Ihren Belegen", "text": "Ich lese eine Auswahl Ihrer echten Rechnungen aus. So sehen Sie vorab, wie gut es funktioniert."},
+    {"titel": "Fixpreis und Einrichtung", "text": "Sie bekommen eine Offerte. Danach richte ich Eingang, Auslesen und Übergabe ein."},
+    {"titel": "Im Alltag", "text": "Belege laufen durch, Sie geben frei. Ich bleibe Ansprechperson, wenn neue Lieferanten oder Sonderfälle dazukommen."}
+  ],
+  "faqTitel": "Häufige Fragen zum Auslesen von Rechnungen",
+  "faqs": [
+    {"q": "Wie zuverlässig liest die KI Rechnungen?", "a": "Bei gut lesbaren PDF-Rechnungen sehr zuverlässig, bei unscharfen Fotos oder ungewöhnlichen Layouts weniger. Darum testen wir vor dem Start mit Ihren eigenen Belegen, und unsichere Felder werden markiert statt geraten."},
+    {"q": "Funktioniert das mit Bexio?", "a": "Ja. Über die Schnittstelle von Bexio werden Belege mit PDF und erkannten Angaben angelegt. Mehr dazu im Ratgeber «Bexio automatisieren»."},
+    {"q": "Und mit Abacus?", "a": "Das hängt von Ihrer Version und den Modulen ab. Möglich sind eine direkte Schnittstelle oder eine Importdatei. Das klären wir im Erstgespräch."},
+    {"q": "Kann die KI auch Quittungen vom Handy lesen?", "a": "Ja, wenn das Foto scharf und vollständig ist. Bei zerknitterten oder handschriftlichen Quittungen wird häufiger etwas markiert, das Sie kurz prüfen."},
+    {"q": "Wer ist verantwortlich, wenn etwas falsch erfasst wird?", "a": "Die Verantwortung für die Buchhaltung bleibt bei Ihnen. Genau deshalb wird nichts ohne Ihre Freigabe gebucht. Die KI spart Ihnen das Abtippen, nicht das Prüfen."},
+    {"q": "Muss ich meine Treuhand einbeziehen?", "a": "Es lohnt sich. Wenn Ihre Treuhand bucht, stimmen wir ab, in welcher Form sie die Belege am liebsten bekommt."}
+  ],
+  "verwandt": [
+    {"name": "Ratgeber: Bexio automatisieren", "pfad": "/ratgeber/bexio-automatisieren"},
+    {"name": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"},
+    {"name": "KI-Agentur Zürich", "pfad": "/ki-agentur-zuerich"},
+    {"name": "KI-Automatisierung Winterthur", "pfad": "/ki-automatisierung-winterthur"}
+  ],
+  "cta": {
+    "titel": "Wie viele Belege tippen Sie",
+    "akzent": "noch von Hand ab?",
+    "text": "Schicken Sie mir im Erstgespräch ein paar Beispiele. Ich zeige Ihnen, was die KI daraus liest und wie der Ablauf bei Ihnen aussehen könnte."
+  }
+}

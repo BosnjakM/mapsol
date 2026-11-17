@@ -374,10 +374,20 @@ export const Kundenstimmen = () => {
 /* ---------- Fragen ---------- */
 const FRAGEN = [
   ['Brauchen wir dafür neue Software?', 'Meistens nicht. Ich verbinde die Programme, die Sie schon nutzen, zum Beispiel Bexio, Outlook oder Excel.'],
-  ['Was kostet das?', 'Das Erstgespräch ist kostenlos. Danach bekommen Sie von mir eine Offerte für den ersten Schritt, bevor etwas gebaut wird.'],
+  ['Was kostet das?', 'Das Erstgespräch ist kostenlos. Für eine Automatisierung bekommen Sie eine Offerte mit Fixpreis für den ersten Schritt, bevor etwas gebaut wird. Websites gibt es ab CHF 999 zum Fixpreis.'],
   ['Was passiert mit unseren Daten?', 'Vor dem Start kläre ich mit Ihnen, welche Daten wohin gehen. Ich wähle die Dienste so, dass sie zum Schweizer Datenschutzgesetz passen.'],
   ['Was, wenn die KI einen Fehler macht?', 'Wo es darauf ankommt, prüft ein Mensch das Resultat, zum Beispiel bei Belegen oder Offerten. Die KI bereitet vor, Ihr Team entscheidet.'],
   ['Arbeiten Sie nur in Zürich?', 'Ich sitze in Neftenbach im Kanton Zürich. Gespräche und Termine gehen vor Ort oder per Video, in der ganzen Deutschschweiz.'],
+];
+
+// Interne Links auf die Leistungsseiten (KI zuerst, Website als Ergänzung)
+const LEISTUNG_LINKS = [
+  ['/ki-automatisierung-winterthur', 'KI-Agentur Winterthur'],
+  ['/ki-agentur-zuerich', 'KI-Agentur Zürich'],
+  ['/rechnungen-automatisch-auslesen', 'Rechnungen automatisch auslesen'],
+  ['/ki-chatbot-website', 'KI-Chatbot für die Website'],
+  ['/software-entwicklung-kmu', 'Software für KMU'],
+  ['/webdesign-winterthur', 'Webdesign Winterthur'],
 ];
 
 // Interne Links auf die stärksten Ratgeber (geben ihnen bei Google mehr Gewicht)
@@ -399,6 +409,14 @@ export const Fragen = () => (
             <p>{antwort}</p>
           </details>
         ))}
+        <div className="m-ratgeber-links">
+          <span className="m-label">Leistungen im Detail</span>
+          <div className="m-links">
+            {LEISTUNG_LINKS.map(([pfad, text]) => (
+              <RouterLink key={pfad} className="m-tlink" to={pfad}>{text}</RouterLink>
+            ))}
+          </div>
+        </div>
         <div className="m-ratgeber-links">
           <span className="m-label">Mehr im Ratgeber</span>
           <div className="m-links">

@@ -7,8 +7,8 @@ import { TELEFON, TELEFON_TEXT, FOTO } from '../components/premium';
 
 // Werte bleiben 'web' und 'automation', weil das Admin-Dashboard und die Mail-Vorlagen damit arbeiten
 const LEISTUNGEN = [
+  { wert: 'automation', text: 'KI & Automatisierung' },
   { wert: 'web', text: 'Website' },
-  { wert: 'automation', text: 'Automatisierung & KI' },
 ];
 
 const DANACH = [
@@ -25,7 +25,7 @@ const Kontakt = () => {
     email: '',
     phone: '',
     message: '',
-    service: 'web' // web oder automation
+    service: 'automation' // web oder automation
   });
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -45,75 +45,69 @@ const Kontakt = () => {
     }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
     setError(null);
 
     // EmailJS-Parameter
-    const serviceId = 'service_afpfy1j'; // Service-ID
-    const templateId = 'template_fw9x2wq'; // Template-ID für Kunden-Bestätigung (BITTE AKTUALISIEREN)
-    const publicKey = 'KO9HWxyOS-h0kfPdY'; // Public Key (BITTE PRÜFEN ob noch gültig)
+    const serviceId = 'service_afpfy1j';
+    const kundenTemplateId = 'template_fw9x2wq'; // Bestätigung an den Kunden
+    const adminTemplateId = 'template_gvq1rpc'; // Benachrichtigung an contact@mapsol.ch (To Email fest im Template)
+    const publicKey = 'KO9HWxyOS-h0kfPdY';
 
-    // EmailJS konfigurieren
-    emailjs.init(publicKey);
+    const leistungText = formData.service === 'web' ? 'Website' : 'KI & Automatisierung';
+    const betreff = formData.subject.trim() || `Anfrage ${leistungText}`;
+    const nachricht = formData.message.trim() || 'Bitte rufen Sie mich zurück.';
 
-    // Zusätzliche Informationen vorbereiten
-    const form = e.target;
-    form.service.value = formData.service; // Service-Typ zum Formular hinzufügen
+    const anfrage = {
+      name: formData.name,
+      email: formData.email,
+      phone: formData.phone || '',
+      subject: betreff,
+      message: nachricht,
+      service: formData.service,
+    };
 
-    // Formular mit EmailJS senden (E-Mail an Kunden)
-    emailjs.sendForm(serviceId, templateId, form, publicKey)
-      .then(async (result) => {
+    // Reihenfolge: 1. speichern, 2. Mail an Mark, 3. Bestätigung an den Kunden.
+    // So geht keine Anfrage verloren, auch wenn eine Mail scheitert.
+    let gespeichert = false;
+    try {
+      // Firebase erst beim Absenden laden (spart auf allen anderen Seiten Ladezeit)
+      const { addContactRequest } = await import('../firebase/contactRequests');
+      await addContactRequest(anfrage);
+      gespeichert = true;
+    } catch (firestoreError) {
+      console.error('Fehler beim Speichern in Firestore:', firestoreError);
+    }
 
-        // Kontaktanfrage in Firestore speichern
-        const contactRequest = {
-          name: formData.name,
-          email: formData.email,
-          phone: formData.phone || '',
-          subject: formData.subject,
-          message: formData.message,
-          service: formData.service,
-        };
+    let markInformiert = false;
+    try {
+      await emailjs.send(serviceId, adminTemplateId, {
+        ...anfrage,
+        phone: anfrage.phone || 'Nicht angegeben',
+        service: leistungText,
+        subject: `🔔 Neue Kontaktanfrage: ${betreff}`,
+      }, publicKey);
+      markInformiert = true;
+    } catch (adminError) {
+      console.error('Admin-Benachrichtigung fehlgeschlagen:', adminError);
+    }
 
-        // In Firestore speichern
-        try {
-          // Firebase erst beim Absenden laden (spart auf allen anderen Seiten Ladezeit)
-          const { addContactRequest } = await import('../firebase/contactRequests');
-          await addContactRequest(contactRequest);
-        } catch (firestoreError) {
-          console.error('Fehler beim Speichern in Firestore:', firestoreError);
-          // Weiter machen, auch wenn Firestore fehlschlägt
-        }
+    if (!gespeichert && !markInformiert) {
+      setError(`Ihre Nachricht konnte leider nicht gesendet werden. Bitte rufen Sie mich direkt an: ${TELEFON_TEXT}, oder schreiben Sie an contact@mapsol.ch.`);
+      setLoading(false);
+      if (window.gtag) window.gtag('event', 'anfrage_fehler', { seite: window.location.pathname });
+      return;
+    }
 
-        // Weiterleitung zur Danke-Seite
-        setLoading(false);
-        navigate('/danke');
+    // Bestätigung an den Kunden: schön, aber nicht nötig
+    emailjs.send(serviceId, kundenTemplateId, { ...anfrage, service: formData.service }, publicKey)
+      .catch((kundenError) => console.error('Bestätigung an Kunden fehlgeschlagen:', kundenError));
 
-        // Admin-Benachrichtigung an contact@mapsol.ch senden
-        // WICHTIG: In EmailJS muss das Template "To Email" FEST auf contact@mapsol.ch eingestellt sein!
-        const adminTemplateId = 'template_gvq1rpc'; // Template-ID für Admin-Benachrichtigung (BITTE AKTUALISIEREN)
-        const adminTemplateParams = {
-          name: formData.name,
-          email: formData.email,
-          phone: formData.phone || 'Nicht angegeben',
-          service: formData.service === 'web' ? 'Web-Applikation' : 'Workflow-Automatisierung',
-          subject: `🔔 Neue Kontaktanfrage: ${formData.subject}`,
-          message: formData.message
-        };
-
-        // Admin-Benachrichtigung asynchron senden (blockiert nicht den Erfolg)
-        emailjs.send(serviceId, adminTemplateId, adminTemplateParams, publicKey)
-          .catch((adminError) => {
-            console.error('Admin-Benachrichtigung fehlgeschlagen:', adminError);
-            // Fehler wird ignoriert, da Kunden-E-Mail bereits erfolgreich war
-          });
-      })
-      .catch((error) => {
-        console.error('Fehler beim Senden der E-Mail:', error.text);
-        setError('Beim Senden Ihrer Nachricht ist ein Fehler aufgetreten. Bitte versuchen Sie es später noch einmal.');
-        setLoading(false);
-      });
+    if (window.gtag) window.gtag('event', 'anfrage_gesendet', { leistung: formData.service, seite: window.location.pathname });
+    setLoading(false);
+    navigate('/danke');
   };
 
   return (
@@ -165,12 +159,12 @@ const Kontakt = () => {
                 </label>
               </div>
               <label>
-                Betreff
-                <input name="subject" value={formData.subject} onChange={handleChange} required />
+                Telefon <span className="m-optional">(freiwillig, für einen Rückruf)</span>
+                <input name="phone" type="tel" autoComplete="tel" value={formData.phone} onChange={handleChange} />
               </label>
               <label>
-                Nachricht
-                <textarea name="message" value={formData.message} onChange={handleChange} rows={6} required />
+                Nachricht <span className="m-optional">(freiwillig)</span>
+                <textarea name="message" value={formData.message} onChange={handleChange} rows={5} placeholder="Worum geht es? Ein Satz reicht. Oder einfach: Bitte rufen Sie mich an." />
               </label>
 
               <button type="submit" className="m-tlink m-tlink-gross" disabled={loading}>

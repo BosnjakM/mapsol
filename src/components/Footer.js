@@ -13,7 +13,12 @@ const SPALTEN = [
     links: [
       { name: 'KI-Automatisierung für KMU', pfad: '/automatisierung-fuer-kmu' },
       { name: 'KI in Winterthur & Zürich', pfad: '/ki-automatisierung-winterthur' },
+      { name: 'KI-Agentur Zürich', pfad: '/ki-agentur-zuerich' },
+      { name: 'Rechnungen auslesen mit KI', pfad: '/rechnungen-automatisch-auslesen' },
+      { name: 'KI-Chatbot für Websites', pfad: '/ki-chatbot-website' },
+      { name: 'Software-Entwicklung für KMU', pfad: '/software-entwicklung-kmu' },
       { name: 'Website erstellen lassen', pfad: '/website-erstellen-lassen' },
+      { name: 'Webdesign Winterthur', pfad: '/webdesign-winterthur' },
       { name: 'SEO für KMU', pfad: '/seo-fuer-kmu' },
       { name: 'Google-Profil einrichten', pfad: '/google-unternehmensprofil-einrichten-lassen' },
       { name: 'Website-Check', pfad: '/website-check' },

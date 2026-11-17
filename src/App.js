@@ -9,6 +9,7 @@ import { ColorModeProvider } from './ThemeContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import { MobilLeiste } from './components/Seite';
 
 // Pages
 import Home from './pages/Home';
@@ -89,6 +90,7 @@ function App({ Router = BrowserRouter, routerProps = {}, helmetContext }) {
                 <Route path="*" element={<NichtGefunden />} />
               </Routes>
               <Footer />
+              <MobilLeiste />
             </Router>
           </ThemeProvider>
         )}

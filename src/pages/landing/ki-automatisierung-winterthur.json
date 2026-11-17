@@ -2,15 +2,15 @@
   "pfad": "/ki-automatisierung-winterthur",
   "bild": {"id": "photo-1606375466143-3c296f03652d", "alt": "Luftaufnahme von Winterthur bei Sonnenuntergang"},
   "seo": {
-    "titel": "KI-Automatisierung & KI-Beratung Winterthur | MAPSOL",
-    "beschreibung": "KI-Automatisierung und KI-Beratung für KMU in Winterthur, Zürich und Umgebung. Persönlich vor Ort, vom gelernten Informatiker aus Neftenbach. Fixpreis pro Ablauf.",
+    "titel": "KI-Agentur Winterthur: KI-Automatisierung für KMU | MAPSOL",
+    "beschreibung": "KI-Agentur für KMU in Winterthur und Zürich: KI-Automatisierung und Beratung vor Ort, vom gelernten Informatiker aus Neftenbach. Fixpreis pro Ablauf.",
     "breadcrumb": "KI-Automatisierung Winterthur",
     "serviceType": "KI-Beratung und KI-Automatisierung für KMU",
     "gebiete": ["Winterthur", "Zürich", "Neftenbach", "Bülach", "Kloten", "Frauenfeld", "Schaffhausen"]
   },
   "hero": {
-    "kicker": "KI für KMU in Winterthur und Zürich",
-    "titel": "KI-Automatisierung und KI-Beratung in Winterthur –",
+    "kicker": "KI-Agentur für KMU in Winterthur und Zürich",
+    "titel": "KI-Agentur in Winterthur: Automatisierung und Beratung –",
     "akzent": "persönlich und vor Ort.",
     "untertitel": "Ich sitze in Neftenbach, wenige Minuten von Winterthur. Ich komme zu Ihnen, schaue mir Ihre Abläufe an und richte KI so ein, dass sie im Alltag wirklich hilft.",
     "cta": "Kostenloses Erstgespräch",
@@ -46,9 +46,12 @@
     "liste": [
       {"titel": "KI-Beratung vor Ort", "text": "Ich komme zu Ihnen, schaue mir an, wo Zeit verloren geht, und zeige, wo KI wirklich hilft. Und wo nicht."},
       {"titel": "KI-Automatisierung", "text": "Belege, E-Mails, Anfragen und Offerten laufen im Hintergrund, verbunden mit Bexio, Outlook oder Excel.", "link": {"text": "Mehr zur KI-Automatisierung", "pfad": "/automatisierung-fuer-kmu"}},
+      {"titel": "Rechnungen automatisch auslesen", "text": "Lieferant, Datum, Betrag und MWST werden aus Belegen gelesen und für Bexio vorbereitet. Sie geben frei.", "link": {"text": "Rechnungen auslesen mit KI", "pfad": "/rechnungen-automatisch-auslesen"}},
+      {"titel": "KI-Chatbot für die Website", "text": "Ein Chatbot beantwortet Fragen aus Ihren eigenen Inhalten und übergibt an Ihr Team, wenn er nicht weiterweiss.", "link": {"text": "Mehr zum KI-Chatbot", "pfad": "/ki-chatbot-website"}},
+      {"titel": "Eigene Software", "text": "Wenn kein Standardprogramm passt: interne Tools, Kundenportale oder Schnittstellen als Webapplikation.", "link": {"text": "Software-Entwicklung für KMU", "pfad": "/software-entwicklung-kmu"}},
       {"titel": "Datenschutz von Anfang an", "text": "Ich kläre mit Ihnen, welche Daten wohin gehen, und wähle Dienste, die zum Schweizer Datenschutzgesetz passen."},
       {"titel": "Einführung fürs Team", "text": "Ich zeige Ihrem Team, wie der neue Ablauf funktioniert. Niemand arbeitet mit einer Blackbox."},
-      {"titel": "Website mit Automatik", "text": "Auf Wunsch auch die Website dazu, mit Anfragen, die direkt in Ihrem System landen.", "link": {"text": "Website erstellen lassen", "pfad": "/website-erstellen-lassen"}},
+      {"titel": "Website mit Automatik", "text": "Auf Wunsch auch die Website dazu, mit Anfragen, die direkt in Ihrem System landen.", "link": {"text": "Webdesign Winterthur", "pfad": "/webdesign-winterthur"}},
       {"titel": "Betreuung aus der Nähe", "text": "Ändert sich bei Ihnen etwas, passe ich den Ablauf an. Wenn nötig, bin ich schnell vor Ort."}
     ]
   },
@@ -105,6 +108,7 @@
   "verwandt": [
     {"name": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"},
     {"name": "Ratgeber: E-Mails mit KI beantworten", "pfad": "/ratgeber/e-mails-mit-ki-beantworten"},
+    {"name": "KI-Agentur Zürich", "pfad": "/ki-agentur-zuerich"},
     {"name": "Über uns", "pfad": "/ueber-uns"},
     {"name": "Website erstellen lassen", "pfad": "/website-erstellen-lassen"}
   ],

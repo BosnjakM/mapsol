@@ -1,0 +1,131 @@
+{
+  "pfad": "/ki-chatbot-website",
+  "bild": {"id": "photo-1602016736566-7ed6a58894bd", "alt": "Hände tippen auf einem Laptop"},
+  "seo": {
+    "titel": "KI-Chatbot für die Website Ihres KMU | MAPSOL",
+    "beschreibung": "KI-Chatbot für KMU-Websites: beantwortet Fragen aus Ihren eigenen Inhalten und übergibt an einen Menschen, wenn nötig. Datenschutz geklärt, Fixpreis.",
+    "breadcrumb": "KI-Chatbot für die Website",
+    "serviceType": "KI-Chatbot für Websites von KMU"
+  },
+  "hero": {
+    "kicker": "KI-Chatbot für KMU",
+    "titel": "Ein KI-Chatbot, der Ihre Website kennt",
+    "akzent": "und weiss, wann er übergeben muss.",
+    "untertitel": "Der Chatbot beantwortet Fragen zu Öffnungszeiten, Leistungen oder Abläufen, und zwar aus den Inhalten, die Sie freigeben. Kann er etwas nicht sicher beantworten, leitet er an Sie oder Ihr Team weiter.",
+    "cta": "Kostenloses Erstgespräch",
+    "ctaKurz": "Erstgespräch",
+    "vorteile": ["Antworten nur aus Ihren Inhalten", "Übergabe an einen Menschen", "Ehrliche Einschätzung, ob er sich lohnt"]
+  },
+  "laufband": {
+    "titel": "Fragen, die ein Chatbot oft übernimmt",
+    "eintraege": [
+      {"name": "Öffnungszeiten"}, {"name": "Anfahrt und Parkplätze"}, {"name": "Ablauf eines Termins"}, {"name": "Welche Unterlagen mitbringen?"},
+      {"name": "Lieferzeiten"}, {"name": "Angebot und Leistungen"}, {"name": "Offertanfrage"}
+    ]
+  },
+  "probleme": {
+    "eyebrow": "Ausgangslage",
+    "titel": "Dieselben Fragen, jeden Tag",
+    "text": "Die Antworten stehen meist schon irgendwo auf der Website. Gefunden werden sie trotzdem nicht.",
+    "liste": [
+      {"titel": "Das Telefon klingelt für Standardfragen", "text": "Wer gerade arbeitet, wird für eine Auskunft unterbrochen, die in einer Minute nachzulesen wäre."},
+      {"titel": "Antworten gut versteckt", "text": "Die Information steht in einem Unterpunkt oder einem PDF. Der Besucher gibt vorher auf."},
+      {"titel": "Fragen am Abend bleiben liegen", "text": "Wer um 21 Uhr eine Frage hat, bekommt erst am nächsten Tag eine Antwort, oder sucht weiter."},
+      {"titel": "Chatbots, die raten", "text": "Einfach eingebaute Chatbots antworten auch dann, wenn sie es nicht wissen. Das schadet mehr, als es hilft."}
+    ]
+  },
+  "statement": {
+    "vorher": "Ein guter Chatbot weiss viel.",
+    "akzent": "Ein sehr guter weiss, was er nicht weiss."
+  },
+  "leistungen": {
+    "eyebrow": "Was ich einrichte",
+    "titel": "Ein Chatbot, der zu Ihrem Betrieb passt",
+    "text": "Keine fertige Vorlage, sondern ein Chatbot mit Ihrem Wissen und Ihren Grenzen.",
+    "liste": [
+      {"titel": "Wissen aus Ihren Inhalten", "text": "Website, häufige Fragen, Preislisten oder Merkblätter. Sie entscheiden, was der Chatbot verwenden darf."},
+      {"titel": "Klare Grenzen", "text": "Er antwortet nur, wenn es dafür eine Grundlage gibt. Keine Diagnosen, keine Rechtsauskünfte, keine verbindlichen Preiszusagen."},
+      {"titel": "Übergabe an einen Menschen", "text": "Bei offenen Fragen bietet er an, Ihr Team zu kontaktieren, und schickt die Anfrage samt Gesprächsverlauf per Mail."},
+      {"titel": "Anfragen direkt ins System", "text": "Kontaktdaten und Anliegen landen dort, wo Sie sie brauchen, zum Beispiel in Bexio oder Ihrem CRM.", "link": {"text": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"}},
+      {"titel": "Passend zu Ihrer Website", "text": "Farben, Schrift und Ton passen zu Ihrem Auftritt. Der Chatbot spricht so, wie Sie mit Kunden sprechen."},
+      {"titel": "Lernen aus den Fragen", "text": "Sie sehen, welche Fragen oft kommen. Das zeigt auch, was auf Ihrer Website noch fehlt."}
+    ]
+  },
+  "flow": {
+    "eyebrow": "Ein Gespräch im Ablauf",
+    "titel": "So kommt der Chatbot zu seiner Antwort",
+    "text": "Er sucht zuerst in Ihren Texten und formuliert erst dann eine Antwort.",
+    "schritte": [
+      {"titel": "Frage kommt", "text": "Ein Besucher fragt zum Beispiel, ob er für den ersten Termin etwas mitbringen muss."},
+      {"titel": "Suche in Ihren Inhalten", "text": "Der Chatbot sucht die passenden Stellen in den Texten, die Sie freigegeben haben."},
+      {"titel": "Antwort oder Rückfrage", "text": "Gibt es eine klare Grundlage, antwortet er kurz und verweist auf die passende Seite. Sonst fragt er nach."},
+      {"titel": "Übergabe", "text": "Bleibt die Frage offen, nimmt er Kontaktdaten auf und leitet das Anliegen an Ihr Team weiter."}
+    ],
+    "link": {"text": "KI-Lösungen für KMU in Zürich", "pfad": "/ki-agentur-zuerich"}
+  },
+  "ratgeber": {
+    "titel": "KI-Chatbot auf der Website: wann er sich lohnt",
+    "abschnitte": [
+      {
+        "titel": "Wann ein Chatbot sinnvoll ist",
+        "text": [
+          "Ein Chatbot lohnt sich, wenn viele Besucher ähnliche Fragen stellen, die Antworten schriftlich festgehalten sind und Anfragen auch ausserhalb der Bürozeiten kommen. Typisch sind Praxen, Fahrschulen, Garagen oder Betriebe mit vielen Terminen."
+        ]
+      },
+      {
+        "titel": "Wann eher nicht",
+        "text": [
+          "Hat Ihre Website wenige Besucher oder ist jede Anfrage ganz individuell, bringt ein Chatbot wenig. Dann helfen eine klare Seite mit häufigen Fragen und ein einfaches Kontaktformular mehr. Das sage ich Ihnen im Erstgespräch offen."
+        ]
+      },
+      {
+        "titel": "Warum der Chatbot nicht frei erfindet",
+        "text": [
+          "Ein reines Sprachmodell antwortet aus allgemeinem Wissen und kann dabei Dinge erfinden. Ein Chatbot für Ihren Betrieb arbeitet anders: Er sucht zuerst in Ihren freigegebenen Inhalten und darf nur daraus antworten. Ändern sich Preise oder Öffnungszeiten, wird diese Grundlage nachgeführt."
+        ]
+      },
+      {
+        "titel": "Datenschutz beim Chatbot",
+        "text": [
+          "Besucher sollen erkennen, dass sie mit einer KI schreiben. Der Chatbot fragt nur nach Daten, die für die Anfrage nötig sind, und Gesprächsverläufe werden nicht länger als nötig gespeichert. Ich wähle Dienste, bei denen Eingaben nicht zum Training verwendet werden, und Sie ergänzen Ihre Datenschutzerklärung entsprechend. Für besonders heikle Themen wie Gesundheitsfragen bleibt der Chatbot bei allgemeinen Auskünften."
+        ]
+      }
+    ]
+  },
+  "vertrauen": {
+    "titel": "Gebaut und betreut",
+    "akzent": "von einem Informatiker."
+  },
+  "preis": {
+    "label": "KI-Chatbot, Einrichtung",
+    "betrag": "Fixpreis",
+    "text": "Die Einrichtung gibt es zum Fixpreis. Laufende Kosten für das KI-Modell hängen von der Anzahl Gespräche ab und werden vor dem Start besprochen.",
+    "inklusive": ["Wissensbasis aus Ihren Inhalten", "Übergabe an Ihr Team", "Einbau in Ihre Website", "Test mit typischen Fragen", "Optional: Betreuung und Auswertung"],
+    "cta": "Angebot anfragen"
+  },
+  "ablauf": [
+    {"titel": "Kostenloses Erstgespräch", "text": "Wir klären, welche Fragen bei Ihnen oft kommen und ob ein Chatbot passt."},
+    {"titel": "Inhalte und Grenzen festlegen", "text": "Sie bestimmen, was der Chatbot verwenden darf und wann er übergibt."},
+    {"titel": "Einrichtung und Test", "text": "Ich richte den Chatbot ein und teste ihn mit echten Fragen aus Ihrem Alltag."},
+    {"titel": "Live und nachgeführt", "text": "Der Chatbot ist auf Ihrer Website. Neue Fragen fliessen in die Wissensbasis ein."}
+  ],
+  "faqTitel": "Häufige Fragen zum KI-Chatbot",
+  "faqs": [
+    {"q": "Erfindet der Chatbot Antworten?", "a": "Er ist so eingerichtet, dass er nur aus Ihren freigegebenen Inhalten antwortet. Findet er keine Grundlage, sagt er das und bietet die Übergabe an Ihr Team an. Vor dem Start testen wir das mit typischen und mit kniffligen Fragen."},
+    {"q": "Funktioniert der Chatbot mit meiner bestehenden Website?", "a": "In den meisten Fällen ja. Er wird mit einem kurzen Code-Abschnitt eingebunden, auch bei Websites aus Baukästen. Das prüfe ich vorab."},
+    {"q": "Ist ein KI-Chatbot mit dem Datenschutz vereinbar?", "a": "Ja, wenn er sauber eingerichtet ist: Hinweis auf die KI, nur nötige Daten, passende Dienste und eine ergänzte Datenschutzerklärung. Die Verantwortung für die Website bleibt bei Ihnen, die nötigen Angaben bekommen Sie von mir."},
+    {"q": "Was kostet ein KI-Chatbot?", "a": "Die Einrichtung gibt es zum Fixpreis, den Sie vor dem Start kennen. Dazu kommen laufende Kosten für das KI-Modell, die von der Anzahl Gespräche abhängen."},
+    {"q": "Versteht der Chatbot auch Französisch oder Englisch?", "a": "Ja, aktuelle Sprachmodelle verstehen mehrere Sprachen. Die Antworten stützen sich aber auf Ihre Inhalte. Gibt es diese nur auf Deutsch, testen wir die Antworten in den anderen Sprachen besonders gut."}
+  ],
+  "verwandt": [
+    {"name": "KI-Agentur Zürich", "pfad": "/ki-agentur-zuerich"},
+    {"name": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"},
+    {"name": "Ratgeber: E-Mails mit KI beantworten", "pfad": "/ratgeber/e-mails-mit-ki-beantworten"},
+    {"name": "Website erstellen lassen", "pfad": "/website-erstellen-lassen"}
+  ],
+  "cta": {
+    "titel": "Welche Fragen beantworten Sie",
+    "akzent": "jeden Tag aufs Neue?",
+    "text": "Erzählen Sie mir im kostenlosen Erstgespräch davon. Ich sage Ihnen ehrlich, ob ein Chatbot bei Ihnen etwas bringt."
+  }
+}

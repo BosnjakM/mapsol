@@ -1,0 +1,132 @@
+{
+  "pfad": "/software-entwicklung-kmu",
+  "bild": {"id": "photo-1498050108023-c5249f4df085", "alt": "Laptop mit Programmcode auf einem hellen Schreibtisch"},
+  "seo": {
+    "titel": "Software-Entwicklung für KMU: individuelle Software | MAPSOL",
+    "beschreibung": "Individuelle Software und Webapplikationen für KMU: interne Tools, Kundenportale, Buchungssysteme, Dashboards und Schnittstellen. Fixpreis pro Etappe.",
+    "breadcrumb": "Software-Entwicklung für KMU",
+    "serviceType": "Individuelle Softwareentwicklung und Webapplikationen für KMU"
+  },
+  "hero": {
+    "kicker": "Individuelle Software für KMU",
+    "titel": "Software, die zu Ihrem Ablauf passt.",
+    "akzent": "Nicht umgekehrt.",
+    "untertitel": "Wenn Standardprogramme nicht reichen und Excel an seine Grenzen kommt, entwickle ich Webapplikationen für Ihren Betrieb: interne Tools, Kundenportale, Buchungssysteme, Dashboards und Schnittstellen zwischen Ihren Programmen.",
+    "cta": "Kostenloses Erstgespräch",
+    "ctaKurz": "Erstgespräch",
+    "vorteile": ["Gelernter Applikationsentwickler EFZ", "Fixpreis pro Etappe", "Läuft im Browser, auch auf dem Handy"]
+  },
+  "laufband": {
+    "titel": "Was ich für KMU entwickle",
+    "eintraege": [
+      {"name": "Interne Tools"}, {"name": "Kundenportale"}, {"name": "Buchungssysteme"}, {"name": "Dashboards"},
+      {"name": "Schnittstellen"}, {"name": "Formulare mit Freigabe"}, {"name": "KI-Funktionen"}
+    ]
+  },
+  "probleme": {
+    "eyebrow": "Ausgangslage",
+    "titel": "Wenn Standardsoftware nicht mehr passt",
+    "text": "Viele KMU arbeiten mit einer Mischung aus Programmen, Excel-Listen und Zetteln. Das geht lange gut, bis es plötzlich nicht mehr geht.",
+    "liste": [
+      {"titel": "Die Excel-Datei ist zum System geworden", "text": "Mehrere Leute arbeiten in derselben Datei, Formeln brechen, und niemand weiss, welche Version stimmt."},
+      {"titel": "Daten werden doppelt erfasst", "text": "Was im einen Programm steht, wird von Hand ins nächste übertragen."},
+      {"titel": "Fast passend ist nicht passend", "text": "Das gekaufte Programm kann vieles, nur genau den Schritt nicht, der für Ihren Betrieb entscheidend ist."},
+      {"titel": "Kunden fragen nach dem Stand", "text": "Wo steht mein Auftrag? Weil Kunden es nicht selbst nachsehen können, landet jede Frage am Telefon."}
+    ]
+  },
+  "statement": {
+    "vorher": "Nicht jede Aufgabe braucht eigene Software.",
+    "akzent": "Aber manche schon."
+  },
+  "leistungen": {
+    "eyebrow": "Was ich baue",
+    "titel": "Webapplikationen für den Alltag im KMU",
+    "text": "Alles läuft im Browser, am Computer wie auf dem Handy. Es muss nichts installiert werden.",
+    "liste": [
+      {"titel": "Interne Tools", "text": "Auftragslisten, Materialverwaltung, Einsatzplanung oder Checklisten, gebaut für die Art, wie Ihr Team arbeitet."},
+      {"titel": "Kundenportale", "text": "Kunden sehen den Stand ihres Auftrags, laden Dokumente hoch oder bestätigen Offerten selbst."},
+      {"titel": "Buchungssysteme", "text": "Termine, Räume, Fahrzeuge oder Geräte online buchen, mit Bestätigung und Erinnerung.", "link": {"text": "Ratgeber: Online-Terminbuchung", "pfad": "/ratgeber/online-terminbuchung-kmu"}},
+      {"titel": "Dashboards", "text": "Die wichtigsten Zahlen aus Ihren Programmen auf einer Seite, aktuell und ohne Zusammenkopieren."},
+      {"titel": "Schnittstellen", "text": "Ihre bestehenden Programme tauschen Daten direkt aus, zum Beispiel Bexio, Ihr Shop oder Ihre Website.", "link": {"text": "Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"}},
+      {"titel": "KI in Ihrer Software", "text": "Wo Texte oder Dokumente verstanden werden müssen, kommt KI dazu, etwa beim Auslesen von Belegen.", "link": {"text": "KI-Lösungen für KMU", "pfad": "/ki-agentur-zuerich"}}
+    ]
+  },
+  "flow": {
+    "eyebrow": "Vorgehen",
+    "titel": "Von der Idee zur Webapplikation",
+    "text": "In Etappen, damit Sie früh etwas in der Hand haben.",
+    "schritte": [
+      {"titel": "Ablauf aufnehmen", "text": "Wir gehen durch, wer heute was macht, welche Daten es gibt und wo es hakt."},
+      {"titel": "Klickbarer Entwurf", "text": "Sie sehen die wichtigsten Masken, bevor programmiert wird, und können früh Rückmeldung geben."},
+      {"titel": "Erste Version im Einsatz", "text": "Der Kern wird gebaut und im Alltag genutzt. Was fehlt, zeigt sich dort am schnellsten."},
+      {"titel": "Ausbau", "text": "Weitere Funktionen kommen Schritt für Schritt dazu, jeweils mit eigener Offerte."}
+    ],
+    "link": {"text": "KI und Software aus der Region Winterthur", "pfad": "/ki-automatisierung-winterthur"}
+  },
+  "ratgeber": {
+    "titel": "Individuelle Software für KMU: worauf es ankommt",
+    "abschnitte": [
+      {
+        "titel": "Kaufen oder entwickeln lassen?",
+        "text": [
+          "Gibt es ein Standardprogramm, das Ihren Ablauf gut abdeckt, ist es meist die bessere Wahl. Das prüfe ich mit Ihnen zuerst.",
+          "Eigene Software lohnt sich, wenn ein Ablauf für Ihren Betrieb zentral ist und kein Programm ihn richtig abbildet, oder wenn mehrere Programme zusammenspielen müssen und dafür bisher Menschen Daten abtippen."
+        ]
+      },
+      {
+        "titel": "Klein starten, dann ausbauen",
+        "text": [
+          "Die erste Version enthält nur den Kern: das, was am meisten Zeit spart. Sie ist schneller fertig, günstiger und zeigt im Alltag, welche Funktionen wirklich gebraucht werden. Der Ausbau folgt in Etappen mit je einem festen Preis."
+        ]
+      },
+      {
+        "titel": "Aus eigener Erfahrung",
+        "text": [
+          "Ich bin gelernter Applikationsentwickler EFZ und studiere Informatik HF. Für MAPSOL selbst habe ich eigene Buchungssysteme und ein eigenes ERP gebaut. Ich arbeite also jeden Tag mit Software, die ich selbst entwickelt habe, und weiss, worauf es im Alltag ankommt."
+        ]
+      },
+      {
+        "titel": "Was vor dem Start geklärt sein sollte",
+        "text": [
+          "Klären Sie, wem der Quellcode gehört, wo die Daten gespeichert werden und wie Sie an Ihre Daten kommen, falls Sie später den Anbieter wechseln. Diese Punkte gehören schriftlich in die Offerte. Auf Wunsch läuft die Software auf Servern in der Schweiz oder der EU."
+        ]
+      }
+    ]
+  },
+  "vertrauen": {
+    "titel": "Software vom",
+    "akzent": "gelernten Applikationsentwickler."
+  },
+  "preis": {
+    "label": "Software-Projekt, pro Etappe",
+    "betrag": "Fixpreis",
+    "text": "Nach dem Erstgespräch und einem kurzen Konzept bekommen Sie eine Offerte mit festem Preis für die erste Etappe. Erst dann wird gebaut.",
+    "inklusive": ["Aufnahme Ihres Ablaufs", "Klickbarer Entwurf", "Entwicklung und Test", "Einführung fürs Team", "Optional: Betreuung, Updates und Backups"],
+    "cta": "Angebot anfragen"
+  },
+  "ablauf": [
+    {"titel": "Kostenloses Erstgespräch", "text": "Sie beschreiben, was heute umständlich ist. Ich sage Ihnen, ob eigene Software sinnvoll ist."},
+    {"titel": "Konzept und Fixpreis", "text": "Ein kurzes Konzept mit dem Umfang der ersten Etappe und einem festen Preis."},
+    {"titel": "Entwicklung", "text": "Ich entwickle die erste Version und stimme Zwischenstände mit Ihnen ab."},
+    {"titel": "Im Einsatz und betreut", "text": "Die Software läuft. Auf Wunsch betreue ich sie weiter und baue sie in Etappen aus."}
+  ],
+  "faqTitel": "Häufige Fragen zur Software-Entwicklung",
+  "faqs": [
+    {"q": "Was kostet individuelle Software?", "a": "Das hängt vom Umfang ab. Darum gibt es nach einem kurzen Konzept einen Fixpreis für die erste Etappe. So wissen Sie vor dem Start, was sie kostet, und entscheiden danach über den Ausbau."},
+    {"q": "Webapplikation oder App?", "a": "Für die meisten KMU reicht eine Webapplikation. Sie läuft im Browser auf Computer, Tablet und Handy und muss nicht über einen App-Store verteilt werden."},
+    {"q": "Kann die Software mit Bexio oder anderen Programmen zusammenarbeiten?", "a": "Ja, sofern das Programm eine Schnittstelle anbietet. Bei Bexio, Microsoft 365, Google und vielen Shops ist das der Fall."},
+    {"q": "Wer betreut die Software danach?", "a": "Auf Wunsch ich. Dazu gehören Updates, Backups und Anpassungen, wenn sich bei Ihnen etwas ändert."},
+    {"q": "Wie lange dauert ein Projekt?", "a": "Das hängt vom Umfang ab. Mit der Offerte bekommen Sie einen Zeitplan für die erste Etappe."}
+  ],
+  "verwandt": [
+    {"name": "KI-Agentur Zürich", "pfad": "/ki-agentur-zuerich"},
+    {"name": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"},
+    {"name": "Ratgeber: Online-Terminbuchung für KMU", "pfad": "/ratgeber/online-terminbuchung-kmu"},
+    {"name": "Über uns", "pfad": "/ueber-uns"}
+  ],
+  "cta": {
+    "titel": "Welcher Ablauf passt in",
+    "akzent": "kein Standardprogramm?",
+    "text": "Erzählen Sie mir im kostenlosen Erstgespräch davon. Danach wissen Sie, ob eigene Software sinnvoll ist und wie eine erste Etappe aussehen könnte."
+  }
+}

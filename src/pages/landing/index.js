@@ -7,5 +7,10 @@ import arztpraxen from './arztpraxen.json';
 import websiteCheck from './website-check.json';
 import automatisierung from './automatisierung-fuer-kmu.json';
 import kiWinterthur from './ki-automatisierung-winterthur.json';
+import kiAgenturZuerich from './ki-agentur-zuerich.json';
+import rechnungenAuslesen from './rechnungen-automatisch-auslesen.json';
+import kiChatbot from './ki-chatbot-website.json';
+import softwareKmu from './software-entwicklung-kmu.json';
+import webdesignWinterthur from './webdesign-winterthur.json';
 
-export const LANDINGPAGES = [websiteErstellen, seoKmu, handwerker, googleProfil, arztpraxen, websiteCheck, automatisierung, kiWinterthur];
+export const LANDINGPAGES = [websiteErstellen, seoKmu, handwerker, googleProfil, arztpraxen, websiteCheck, automatisierung, kiWinterthur, kiAgenturZuerich, rechnungenAuslesen, kiChatbot, softwareKmu, webdesignWinterthur];

@@ -145,14 +145,14 @@ const Home = () => {
         )}
         <div className="m-schatten" aria-hidden="true" />
         <div className="m-wrap m-hero-in" style={{ paddingTop: kopfHoehe + 20 }}>
-          <h1 className="m-h1 m-h1-auftritt">
+          <p className="m-h1 m-h1-auftritt">
             <span className="m-w" style={{ '--i': 0 }}><span>Weniger</span></span>{' '}
             <span className="m-w" style={{ '--i': 1 }}><span>KI-Gerede.</span></span>
             <br />
             <span className="m-w" style={{ '--i': 2 }}><span>Mehr</span></span>{' '}
             <span className="m-w" style={{ '--i': 3 }}><span className="m-verlauf">Informatik.</span></span>
-          </h1>
-          <p className="m-lead m-hero-lead">Websites und KI-Automatisierung für KMU, von einem gelernten Informatiker.</p>
+          </p>
+          <h1 className="m-lead m-hero-lead">KI-Automatisierung, Software und Websites für KMU in Winterthur und Zürich. Vom gelernten Informatiker aus Neftenbach.</h1>
           <div className="m-hero-unten">
             <RouterLink className="m-tlink m-tlink-gross" to="/kontakt">Erstgespräch vereinbaren <span className="m-pfeil" aria-hidden="true">→</span></RouterLink>
             <ZuerichZeit />

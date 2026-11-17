@@ -1,6 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
-import { Seite, SeitenKopf, Abschnitt, Reihen, Karten, Schritte, Wissen, Preis, Fragen, Verwandt, Schluss, MobilLeiste, HauptLink, TelefonLink, Foto, Qualifikation } from '../components/Seite';
+import { Seite, SeitenKopf, Abschnitt, Reihen, Karten, Schritte, Wissen, Preis, Fragen, Verwandt, Schluss, HauptLink, TelefonLink, Foto, Qualifikation } from '../components/Seite';
 import { FOTO } from '../components/premium';
 
 /*
@@ -56,7 +56,7 @@ const PremiumLanding = ({ daten: d }) => {
           url: 'https://www.mapsol.ch',
           telephone: '+41-76-310-15-12',
           email: 'contact@mapsol.ch',
-          address: { '@type': 'PostalAddress', addressLocality: 'Zürich', addressCountry: 'CH' },
+          address: { '@type': 'PostalAddress', addressLocality: 'Neftenbach', addressRegion: 'ZH', addressCountry: 'CH' },
         },
         // Regionale Seiten nennen ihre Orte, alle anderen gelten für die ganze Schweiz
         areaServed: d.seo.gebiete ? d.seo.gebiete.map((name) => ({ '@type': 'City', name })) : [{ '@type': 'Country', name: 'Switzerland' }],
@@ -176,7 +176,6 @@ const PremiumLanding = ({ daten: d }) => {
 
       <Schluss titel={d.cta.titel} akzent={d.cta.akzent} text={d.cta.text} cta={d.hero.cta} />
 
-      <MobilLeiste cta={d.hero.ctaKurz || d.hero.cta} />
     </Seite>
   );
 };

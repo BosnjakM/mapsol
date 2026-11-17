@@ -37,10 +37,11 @@
     }
     // Klicks auf Telefonnummer und E-Mail-Adresse als eigene Ereignisse messen
     document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+      var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"], a[href^="https://wa.me/"]');
       if (!a || /^\/admin/.test(location.pathname)) return;
-      var tel = a.getAttribute('href').indexOf('tel:') === 0;
-      gtag('event', tel ? 'anruf_klick' : 'email_klick', { seite: location.pathname });
+      var h = a.getAttribute('href');
+      var name = h.indexOf('tel:') === 0 ? 'anruf_klick' : h.indexOf('mailto:') === 0 ? 'email_klick' : 'whatsapp_klick';
+      gtag('event', name, { seite: location.pathname });
     });
   </script>
 </head>

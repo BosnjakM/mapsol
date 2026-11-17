@@ -1,0 +1,134 @@
+{
+  "pfad": "/ki-agentur-zuerich",
+  "bild": {"id": "photo-1651684195895-38708dc94cfa", "alt": "Zwei Personen planen am Laptop mit Kaffee und Notizen"},
+  "seo": {
+    "titel": "KI-Agentur Zürich: KI-Lösungen für KMU | MAPSOL",
+    "beschreibung": "KI-Agentur für KMU in Zürich: Beratung, Automatisierung und Software aus einer Hand. Ein Informatiker, der selbst baut und betreut. Fixpreis pro Ablauf.",
+    "breadcrumb": "KI-Agentur Zürich",
+    "serviceType": "KI-Beratung, KI-Automatisierung und KI-Lösungen für KMU",
+    "gebiete": ["Zürich", "Winterthur"]
+  },
+  "hero": {
+    "kicker": "KI-Agentur für KMU in Zürich",
+    "titel": "KI-Agentur für KMU in Zürich.",
+    "akzent": "Mit einer Person, die selbst baut.",
+    "untertitel": "MAPSOL ist keine grosse Agentur. Ich bin Informatiker, berate Sie, baue die KI-Lösung selbst und betreue sie danach. Vom ersten Gespräch bis zum laufenden Betrieb haben Sie eine Ansprechperson.",
+    "cta": "Kostenloses Erstgespräch",
+    "ctaKurz": "Erstgespräch",
+    "vorteile": ["Beratung, Umsetzung und Betreuung aus einer Hand", "Fixpreis pro Ablauf", "Datenschutz nach revDSG geklärt"]
+  },
+  "laufband": {
+    "titel": "Typische erste Projekte",
+    "eintraege": [
+      {"name": "Belege auslesen"}, {"name": "E-Mail-Entwürfe"}, {"name": "Anfragen erfassen"}, {"name": "Offerten vorbereiten"},
+      {"name": "Chatbot für die Website"}, {"name": "Wochenberichte"}, {"name": "Interne Tools"}
+    ]
+  },
+  "probleme": {
+    "eyebrow": "Ausgangslage",
+    "titel": "Warum KI-Projekte in KMU oft nicht vom Fleck kommen",
+    "text": "Am Interesse fehlt es selten. Meist hapert es am Einstieg und daran, dass niemand die Lösung nach dem Start weiter betreut.",
+    "liste": [
+      {"titel": "Zu gross gedacht", "text": "Das erste Projekt soll gleich alles lösen. Nach Monaten läuft noch kein einziger Ablauf."},
+      {"titel": "Zu viele Übergaben", "text": "Eine Person berät, eine andere baut, eine dritte betreut. Bei jeder Übergabe geht Wissen über Ihren Betrieb verloren."},
+      {"titel": "Datenschutz bleibt offen", "text": "Niemand sagt klar, welche Daten in welchen Dienst gehen dürfen. Also bleibt das Projekt liegen."},
+      {"titel": "Werkzeug statt Ablauf", "text": "Es wird eine Lizenz gekauft, aber im Betrieb ändert sich nichts, weil der Ablauf nicht angepasst wurde."}
+    ]
+  },
+  "statement": {
+    "vorher": "Kurzer Weg:",
+    "akzent": "Wer Sie berät, baut auch."
+  },
+  "leistungen": {
+    "eyebrow": "Was eine KI-Agentur für KMU tut",
+    "titel": "Beraten, bauen, betreuen",
+    "text": "Diese Aufgaben übernehme ich für KMU in Zürich und Umgebung. Sie können mit einer davon anfangen.",
+    "liste": [
+      {"titel": "KI-Beratung", "text": "Wir gehen Ihre Abläufe durch und klären, wo KI Zeit spart und wo sie nichts bringt. Danach wissen Sie, womit sich ein Start lohnt."},
+      {"titel": "KI-Automatisierung", "text": "Wiederkehrende Arbeit mit E-Mails, Anfragen und Offerten läuft im Hintergrund, verbunden mit Ihren Programmen.", "link": {"text": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"}},
+      {"titel": "Belege und Rechnungen", "text": "Lieferantenrechnungen werden ausgelesen und für Bexio, Abacus oder Excel vorbereitet. Sie geben frei.", "link": {"text": "Rechnungen automatisch auslesen", "pfad": "/rechnungen-automatisch-auslesen"}},
+      {"titel": "KI-Chatbot", "text": "Ein Chatbot beantwortet Fragen auf Ihrer Website aus Ihren eigenen Inhalten und übergibt an Ihr Team, wenn nötig.", "link": {"text": "KI-Chatbot für die Website", "pfad": "/ki-chatbot-website"}},
+      {"titel": "Individuelle Software", "text": "Wo kein Standardprogramm passt, entwickle ich Webapplikationen, Portale und Schnittstellen.", "link": {"text": "Software-Entwicklung für KMU", "pfad": "/software-entwicklung-kmu"}},
+      {"titel": "Betrieb und Betreuung", "text": "Ich überwache die Abläufe, passe sie an, wenn sich bei Ihnen etwas ändert, und bleibe erreichbar."}
+    ]
+  },
+  "flow": {
+    "eyebrow": "Ein typisches erstes Projekt",
+    "titel": "Beispiel: Anfragen per E-Mail",
+    "text": "Viele KMU starten mit dem Postfach, weil dort jeden Tag ähnliche Arbeit anfällt.",
+    "schritte": [
+      {"titel": "Anfrage kommt an", "text": "Ein Kunde schreibt an Ihre Info-Adresse, zum Beispiel wegen einer Offerte oder eines Termins."},
+      {"titel": "KI ordnet zu", "text": "Die Nachricht wird als Offertanfrage, Terminwunsch oder Reklamation erkannt und markiert."},
+      {"titel": "Entwurf liegt bereit", "text": "Für Standardfälle entsteht ein Antwortentwurf mit Ihren Angaben und in Ihrem Ton."},
+      {"titel": "Ihr Team sendet", "text": "Jemand aus Ihrem Team prüft den Entwurf, passt ihn bei Bedarf an und sendet ihn ab."}
+    ],
+    "link": {"text": "Ratgeber: E-Mails mit KI beantworten", "pfad": "/ratgeber/e-mails-mit-ki-beantworten"}
+  },
+  "ratgeber": {
+    "titel": "KI-Agentur in Zürich: was Sie vor dem Auftrag klären sollten",
+    "abschnitte": [
+      {
+        "titel": "Grosse Agentur oder eine Person?",
+        "text": [
+          "Eine grosse Agentur hat mehr Leute und kann sehr grosse Projekte parallel stemmen. Für ein KMU mit ein oder zwei Abläufen zählt meist etwas anderes: dass jemand die Technik wirklich versteht und auch nach dem Start erreichbar bleibt.",
+          "Bei MAPSOL ist das dieselbe Person. Braucht ein Vorhaben über Monate ein ganzes Team, sage ich Ihnen das im Erstgespräch offen."
+        ]
+      },
+      {
+        "titel": "Datenschutz nach revDSG",
+        "text": [
+          "Seit September 2023 gilt in der Schweiz das revidierte Datenschutzgesetz. Für KI heisst das: Sie sollten wissen, welche Personendaten in welchen Dienst gehen, wo sie verarbeitet werden und wozu.",
+          "Vor dem Start halte ich diese Datenflüsse mit Ihnen kurz fest. Wo möglich nutze ich Geschäftszugänge, bei denen Eingaben nicht zum Training verwendet werden, und Server in der Schweiz oder der EU. Besonders schützenswerte Daten wie Gesundheitsangaben lassen wir weg oder behandeln sie gesondert."
+        ]
+      },
+      {
+        "titel": "Wie der Preis entsteht",
+        "text": [
+          "Statt offener Stundenabrechnung gibt es pro Ablauf einen Fixpreis, den Sie vor dem Start kennen. Er hängt davon ab, wie viele Programme beteiligt sind und wie viele Sonderfälle es gibt. Allfällige laufende Kosten für KI-Dienste oder Server bespreche ich mit Ihnen, bevor etwas gebaut wird."
+        ]
+      },
+      {
+        "titel": "In Zürich vor Ort, sonst per Video",
+        "text": [
+          "Mein Büro ist in Neftenbach bei Winterthur. Für die Analyse komme ich gerne zu Ihnen nach Zürich, weil man Abläufe am besten dort versteht, wo sie stattfinden. Abstimmungen und Tests laufen danach meist per Video. Für Betriebe rund um Winterthur gibt es eine eigene Seite: [KI-Automatisierung Winterthur](/ki-automatisierung-winterthur)."
+        ]
+      }
+    ]
+  },
+  "vertrauen": {
+    "titel": "Kein Agentur-Team.",
+    "akzent": "Ein Informatiker, der selbst baut."
+  },
+  "preis": {
+    "label": "KI-Projekt, pro Ablauf",
+    "betrag": "Fixpreis",
+    "text": "Nach dem kostenlosen Erstgespräch bekommen Sie eine Offerte mit festem Preis für den ersten Ablauf. Erst dann wird gebaut.",
+    "inklusive": ["Analyse an Ihren echten Daten", "Klärung der Datenflüsse nach revDSG", "Umsetzung und Test", "Einführung fürs Team", "Optional: Betreuung und Anpassungen"],
+    "cta": "Angebot anfragen"
+  },
+  "ablauf": [
+    {"titel": "Kostenloses Erstgespräch", "text": "15 Minuten am Telefon oder per Video. Sie schildern, wo Zeit verloren geht."},
+    {"titel": "Analyse und Offerte", "text": "Ich schaue mir den Ablauf an, in Zürich gerne vor Ort, und schicke Ihnen einen Fixpreis."},
+    {"titel": "Umsetzung mit echten Fällen", "text": "Ich baue den Ablauf und teste ihn mit Beispielen aus Ihrem Alltag, bevor er live geht."},
+    {"titel": "Betrieb und nächster Schritt", "text": "Der Ablauf läuft, Ihr Team kennt ihn. Danach entscheiden Sie, ob ein zweiter folgt."}
+  ],
+  "faqTitel": "Häufige Fragen zur KI-Agentur",
+  "faqs": [
+    {"q": "Ist MAPSOL eine KI-Agentur?", "a": "MAPSOL ist ein Einzelunternehmen. Ich übernehme die Aufgaben, die eine KI-Agentur für KMU erledigt: Beratung, Umsetzung und Betreuung. Der Unterschied: Sie sprechen immer mit der Person, die Ihre Lösung baut."},
+    {"q": "Welches Projekt eignet sich für den Anfang?", "a": "Ein Ablauf, der oft vorkommt und klare Regeln hat. Häufig sind das Belege, wiederkehrende E-Mails oder Anfragen über die Website. Daran sehen Sie schnell, ob sich KI für Ihren Betrieb lohnt."},
+    {"q": "Was kostet ein KI-Projekt?", "a": "Das Erstgespräch ist kostenlos. Danach gibt es pro Ablauf einen Fixpreis, den Sie kennen, bevor etwas gebaut wird. Laufende Kosten für KI-Dienste oder Server bespreche ich vorher mit Ihnen."},
+    {"q": "Ist das mit dem revDSG vereinbar?", "a": "Ich plane jeden Ablauf so, dass er zum Schweizer Datenschutzgesetz passt, und halte fest, welche Daten wohin gehen. Die Verantwortung für die Daten bleibt bei Ihrem Betrieb. Die Übersicht, die Sie dafür brauchen, bekommen Sie von mir."},
+    {"q": "Mit welchen KI-Modellen arbeiten Sie?", "a": "Ich wähle das Modell je nach Aufgabe, zum Beispiel von OpenAI oder Anthropic. Ich bin an keinen Anbieter gebunden und nehme, was für Ihren Ablauf und Ihre Daten passt."}
+  ],
+  "verwandt": [
+    {"name": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"},
+    {"name": "KI-Automatisierung Winterthur", "pfad": "/ki-automatisierung-winterthur"},
+    {"name": "Ratgeber: KI-Automatisierung für KMU", "pfad": "/ratgeber/ki-automatisierung-kmu"},
+    {"name": "Über uns", "pfad": "/ueber-uns"}
+  ],
+  "cta": {
+    "titel": "Womit soll Ihr Betrieb",
+    "akzent": "bei KI anfangen?",
+    "text": "Erzählen Sie mir im kostenlosen Erstgespräch, wo bei Ihnen Zeit verloren geht. Sie bekommen eine ehrliche Einschätzung, auch wenn die Antwort lautet, dass KI nicht passt."
+  }
+}

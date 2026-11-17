@@ -193,7 +193,7 @@ const Garagen = () => (
                 email: 'contact@mapsol.ch',
                 address: {
                   '@type': 'PostalAddress',
-                  addressLocality: 'Zürich',
+                  addressLocality: 'Neftenbach',
                   addressCountry: 'CH',
                 },
               },

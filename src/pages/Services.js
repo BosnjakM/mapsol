@@ -15,6 +15,9 @@ const LEISTUNGEN = [
     liste: ['Programme verbinden, die Sie schon nutzen', 'Belege und Rechnungen von KI auslesen lassen', 'Anfragen automatisch erfassen und weiterleiten', 'Bestätigungen und Erinnerungen per Mail oder SMS', 'Daten zwischen Website, Buchhaltung und CRM abgleichen', 'Passend zu Ihren Abläufen, nicht umgekehrt'],
     links: [
       { text: 'Automatisierung für KMU', pfad: '/automatisierung-fuer-kmu' },
+      { text: 'Rechnungen automatisch auslesen', pfad: '/rechnungen-automatisch-auslesen' },
+      { text: 'KI-Chatbot für die Website', pfad: '/ki-chatbot-website' },
+      { text: 'Software für KMU', pfad: '/software-entwicklung-kmu' },
       { text: 'Ratgeber: Bexio automatisieren', pfad: '/ratgeber/bexio-automatisieren' },
     ],
   },
@@ -27,6 +30,7 @@ const LEISTUNGEN = [
     liste: ['Individuelles Design, passend zu Ihrem Betrieb', 'Perfekt auf dem Handy und schnell geladen', 'Für Google und KI-Suchen aufgebaut', 'Kontaktformular, Offertanfrage oder Online-Termin', 'Hilfe bei Texten und Bildern', 'Wächst mit, zum Beispiel mit Automatisierung'],
     links: [
       { text: 'Website erstellen lassen', pfad: '/website-erstellen-lassen' },
+      { text: 'Webdesign Winterthur', pfad: '/webdesign-winterthur' },
       { text: 'Kostenloser Website-Check', pfad: '/website-check' },
     ],
   },

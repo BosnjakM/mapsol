@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link as RouterLink } from 'react-router-dom';
+import { Link as RouterLink, useLocation } from 'react-router-dom';
 import { useColorMode } from '../ThemeContext';
 import { TELEFON, TELEFON_TEXT, FOTO } from './premium';
 import '../pages/Start.css';
@@ -329,23 +329,30 @@ export const Schluss = ({ label = 'Kontakt', titel = 'Erzählen Sie mir, wo es b
   </section>
 );
 
-// Handy: feste Leiste unten, sobald der Kopfbereich weg ist (nicht ganz unten, dort steht der Schluss)
-export const MobilLeiste = ({ cta = 'Erstgespräch vereinbaren' }) => {
+// Handy: feste Leiste unten (auf allen Seiten ausser Kontakt, Danke, Admin), sobald man etwas gescrollt hat
+export const WHATSAPP = 'https://wa.me/41763101512?text=' + encodeURIComponent('Hallo Mark, ich habe eine Frage zu ');
+export const MobilLeiste = () => {
+  const { pathname } = useLocation();
+  const { mode } = useColorMode();
   const [an, setAn] = useState(false);
   useEffect(() => {
     const pruefen = () => {
       const y = window.scrollY;
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      setAn(y > 560 && y < max - 520);
+      setAn(y > 240 && y < max - 360);
     };
     pruefen();
     window.addEventListener('scroll', pruefen, { passive: true });
     return () => window.removeEventListener('scroll', pruefen);
-  }, []);
+  }, [pathname]);
+  if (/^\/(kontakt|danke|admin|projekte|demos)/.test(pathname)) return null;
   return (
-    <div className={`m-leiste${an ? ' ist-an' : ''}`} aria-hidden={!an}>
-      <RouterLink className="m-tlink" to="/kontakt" tabIndex={an ? 0 : -1}>{cta} <span className="m-pfeil" aria-hidden="true">→</span></RouterLink>
-      <a className="m-leiste-tel" href={`tel:${TELEFON}`} tabIndex={an ? 0 : -1}>Anrufen</a>
+    <div className={`m-root m-leiste${mode === 'light' ? ' ist-hell' : ''}${an ? ' ist-an' : ''}`} aria-hidden={!an}>
+      <RouterLink className="m-tlink" to="/kontakt" tabIndex={an ? 0 : -1}>Erstgespräch <span className="m-pfeil" aria-hidden="true">→</span></RouterLink>
+      <span className="m-leiste-rechts">
+        <a className="m-leiste-tel" href={WHATSAPP} target="_blank" rel="noopener noreferrer" tabIndex={an ? 0 : -1}>WhatsApp</a>
+        <a className="m-leiste-tel" href={`tel:${TELEFON}`} tabIndex={an ? 0 : -1}>Anrufen</a>
+      </span>
     </div>
   );
 };
