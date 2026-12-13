@@ -1,0 +1,126 @@
+{
+  "pfad": "/it-betreuung-kmu",
+  "bild": {"id": "photo-1614064641938-3bbee52942c7", "alt": "Rotes Vorhängeschloss auf einer beleuchteten Laptop-Tastatur"},
+  "seo": {
+    "titel": "IT-Betreuung für KMU und Praxen in Winterthur & Zürich | MAPSOL",
+    "beschreibung": "Externe IT für KMU und Arztpraxen: Geräte, Zugänge, Passwörter, Netzwerk, Microsoft 365 und Backups. Eine feste Ansprechperson aus Neftenbach bei Winterthur.",
+    "breadcrumb": "IT-Betreuung für KMU",
+    "serviceType": "IT-Betreuung und IT-Support für KMU",
+    "gebiete": ["Winterthur", "Zürich", "Neftenbach", "Zürcher Weinland", "Deutschschweiz"]
+  },
+  "hero": {
+    "kicker": "IT-Betreuung für KMU und Praxen",
+    "titel": "Externe IT für Ihr KMU –",
+    "akzent": "mit einer Person, die Sie anrufen können.",
+    "untertitel": "Kein eigener Informatiker im Haus? Ich kümmere mich um Geräte, Zugänge, Netzwerk und Programme. Und ich bin da, wenn etwas nicht mehr geht.",
+    "cta": "Kostenloses Erstgespräch",
+    "ctaKurz": "Erstgespräch",
+    "vorteile": ["Eine feste Ansprechperson", "Vor Ort in Winterthur und Zürich", "Gelernter Informatiker"]
+  },
+  "laufband": {
+    "titel": "Womit ich Ihnen helfe",
+    "eintraege": [
+      {"name": "Mac"}, {"name": "Windows"}, {"name": "iPhone"}, {"name": "Microsoft 365"}, {"name": "Google Workspace"},
+      {"name": "WLAN"}, {"name": "Drucker"}, {"name": "Backups"}, {"name": "Passwörter"}
+    ]
+  },
+  "probleme": {
+    "eyebrow": "Ausgangslage",
+    "titel": "Typisch für kleine Betriebe ohne eigene IT",
+    "text": "Lange läuft alles. Bis ein Passwort fehlt, ein Gerät gesperrt ist oder die Person, die sich früher um die IT gekümmert hat, nicht mehr da ist.",
+    "liste": [
+      {"titel": "Niemand kennt die Passwörter", "text": "Zugänge liegen bei einer Person, auf Zetteln oder in einem alten Browser. Fehlt sie, kommt niemand mehr rein."},
+      {"titel": "Ein Gerät ist gesperrt", "text": "Ein Mac oder PC lässt sich nicht mehr entsperren und muss sauber zurückgesetzt werden, ohne dass Daten verloren gehen."},
+      {"titel": "WLAN und Drucker zicken", "text": "Das Netz ist langsam, der Drucker verschwindet, und jeder Neustart ist ein Glücksspiel."},
+      {"titel": "Keine Ahnung, ob es Backups gibt", "text": "Ob Daten gesichert werden, merkt man meist erst, wenn sie weg sind."},
+      {"titel": "Der frühere IT-Betreuer ist weg", "text": "Es gibt keine Dokumentation, und niemand weiss, wie die Infrastruktur aufgebaut ist."}
+    ]
+  },
+  "statement": {
+    "vorher": "Gute IT merkt man nicht.",
+    "akzent": "Man merkt nur, wenn sie fehlt."
+  },
+  "leistungen": {
+    "eyebrow": "Leistungen",
+    "titel": "Was ich für Sie übernehme",
+    "text": "Sie entscheiden, ob ich nur einen einzelnen Fall löse oder Ihre IT laufend betreue.",
+    "liste": [
+      {"titel": "Bestandesaufnahme", "text": "Ich schaue mir Geräte, Zugänge, Netzwerk und Programme an und schreibe auf, was es gibt und wo es Lücken hat."},
+      {"titel": "Zugänge und Passwörter", "text": "Verlorene Zugänge stelle ich über die offiziellen Wege von Apple, Microsoft oder Google wieder her. Danach liegen alle Passwörter in einem Passwort-Manager, auf den Ihr Betrieb Zugriff hat."},
+      {"titel": "Geräte einrichten und zurücksetzen", "text": "Neue Mac- und Windows-Geräte, iPhones und Tablets einrichten, alte sicher zurücksetzen und Daten übernehmen."},
+      {"titel": "Netzwerk, WLAN und Drucker", "text": "Ein stabiles Netz, ein getrenntes Gäste-WLAN und Drucker, die zuverlässig gefunden werden."},
+      {"titel": "Microsoft 365 und Google Workspace", "text": "E-Mail-Konten, gemeinsame Kalender und Ablagen, Rechte für Mitarbeitende, Zwei-Faktor-Anmeldung."},
+      {"titel": "Backups und Sicherheit", "text": "Automatische Sicherungen, die regelmässig getestet werden, aktuelle Updates und klare Regeln, wer worauf Zugriff hat.", "link": {"text": "Ratgeber: Website gehackt", "pfad": "/ratgeber/website-gehackt"}}
+    ]
+  },
+  "flow": {
+    "eyebrow": "So starten wir",
+    "titel": "Vom ersten Anruf zur geordneten IT",
+    "text": "So läuft eine Übernahme typischerweise ab.",
+    "schritte": [
+      {"titel": "Das dringende Problem lösen", "text": "Zuerst das, was gerade nicht geht, zum Beispiel ein gesperrtes Gerät oder ein fehlender Zugang."},
+      {"titel": "Bestandesaufnahme", "text": "Ich erfasse Geräte, Konten, Netzwerk und Programme und halte alles in einer Dokumentation fest."},
+      {"titel": "Aufräumen und absichern", "text": "Passwörter zentral ablegen, Backups einrichten, Zwei-Faktor-Anmeldung aktivieren."},
+      {"titel": "Laufend betreut", "text": "Sie haben eine Ansprechperson. Bei Fragen rufen Sie an, Neues richte ich ein."}
+    ]
+  },
+  "ratgeber": {
+    "titel": "Gut zu wissen",
+    "abschnitte": [
+      {
+        "titel": "Die Dokumentation gehört Ihnen",
+        "text": [
+          "Alles, was ich einrichte, schreibe ich so auf, dass auch eine andere Fachperson damit weiterarbeiten kann. Ihr Betrieb soll nie wieder von einer einzelnen Person abhängen, auch nicht von mir."
+        ]
+      },
+      {
+        "titel": "Praxen und heikle Daten",
+        "text": [
+          "In Arztpraxen und anderen Betrieben mit Gesundheits- oder Personendaten gelten strengere Regeln. Zugänge, Backups und Rechte richte ich so ein, dass sie zum Schweizer Datenschutzgesetz passen. Bei Fachsoftware stimme ich mich mit Ihrem Softwareanbieter ab."
+        ]
+      },
+      {
+        "titel": "IT und KI aus einer Hand",
+        "text": [
+          "Wenn die Grundlage stimmt, lohnt sich oft der nächste Schritt: Abläufe, die von selbst laufen, oder ein Buchungstool, das Ihr Team selbst pflegt. Das kommt aus derselben Hand."
+        ]
+      }
+    ]
+  },
+  "vertrauen": {
+    "titel": "Kein Callcenter.",
+    "akzent": "Ein Informatiker."
+  },
+  "preis": {
+    "label": "IT-Betreuung",
+    "betrag": "Offerte",
+    "text": "Nach dem kostenlosen Erstgespräch wissen Sie, was es kostet, bevor ich anfange. Sie entscheiden, ob es ein einzelner Einsatz ist oder eine laufende Betreuung.",
+    "inklusive": ["Bestandesaufnahme", "Lösung des akuten Problems", "Dokumentation Ihrer IT", "Einführung fürs Team", "Optional: laufende Betreuung"],
+    "cta": "Angebot anfragen"
+  },
+  "ablauf": [
+    {"titel": "Kostenloses Erstgespräch", "text": "Sie erzählen mir, was nicht läuft und wie Ihre IT heute aussieht."},
+    {"titel": "Vor Ort anschauen", "text": "Ich schaue mir Geräte und Netzwerk bei Ihnen an und sage, was nötig ist."},
+    {"titel": "Offerte und Umsetzung", "text": "Sie bekommen eine Offerte. Danach löse ich das Problem und räume auf."},
+    {"titel": "Betreut, wenn Sie wollen", "text": "Ich bleibe Ihre Ansprechperson für Fragen, neue Geräte und Änderungen."}
+  ],
+  "faqTitel": "Häufige Fragen zur IT-Betreuung",
+  "faqs": [
+    {"q": "Wir haben ein Passwort verloren. Können Sie helfen?", "a": "Meistens ja. Bei Apple, Microsoft und Google gibt es offizielle Wege, um einen Zugang wiederherzustellen, wenn Sie nachweisen können, dass er Ihnen gehört. Geht das nicht, setze ich das Gerät sauber zurück und richte es neu ein."},
+    {"q": "Betreuen Sie auch Arztpraxen?", "a": "Ja. Gerade in Praxen gibt es oft keine eigene IT, aber heikle Daten. Ich achte besonders auf Zugänge, Backups und Datenschutz und stimme mich bei Fachsoftware mit dem Anbieter ab."},
+    {"q": "Kommen Sie vor Ort?", "a": "Ja, in Winterthur, Zürich und Umgebung. Vieles lässt sich danach auch per Fernzugriff lösen, wenn Sie das erlauben."},
+    {"q": "Muss ich einen Vertrag abschliessen?", "a": "Nein. Sie können mich für einen einzelnen Einsatz holen. Eine laufende Betreuung lohnt sich, wenn Sie regelmässig Fragen haben oder neue Geräte dazukommen."},
+    {"q": "Was ist mit Mac und Windows?", "a": "Ich arbeite mit beiden, dazu mit iPhone, Android, Microsoft 365 und Google Workspace."}
+  ],
+  "verwandt": [
+    {"name": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"},
+    {"name": "Software-Entwicklung für KMU", "pfad": "/software-entwicklung-kmu"},
+    {"name": "Website für Arztpraxen", "pfad": "/fuer-arztpraxen"},
+    {"name": "Ratgeber: Website gehackt", "pfad": "/ratgeber/website-gehackt"}
+  ],
+  "cta": {
+    "titel": "Was läuft bei Ihnen",
+    "akzent": "gerade nicht?",
+    "text": "Rufen Sie an oder schreiben Sie mir. Im kostenlosen Erstgespräch klären wir, was dringend ist und was warten kann."
+  }
+}

@@ -16,6 +16,8 @@ import CodeIcon from '@mui/icons-material/Code';
 import ArticleIcon from '@mui/icons-material/Article';
 import ContactsIcon from '@mui/icons-material/Contacts';
 import InfoOutlinedIcon from '@mui/icons-material/InfoOutlined';
+import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
+import ComputerIcon from '@mui/icons-material/Computer';
 import Logo from './Logo';
 import { useColorMode } from '../ThemeContext';
 
@@ -25,7 +27,8 @@ const Navbar = () => {
   const [scrollProgress, setScrollProgress] = useState(0);
   const theme = useTheme();
   const { toggleColorMode, mode } = useColorMode();
-  const isMobile = useMediaQuery(theme.breakpoints.down('md'));
+  // Sieben Menüpunkte: unter 1200 px Breite das Handy-Menü zeigen
+  const isMobile = useMediaQuery(theme.breakpoints.down('lg'));
   const isDark = mode === 'dark';
   const isSmallMobile = useMediaQuery(theme.breakpoints.down('sm'));
   const location = useLocation();
@@ -68,6 +71,8 @@ const Navbar = () => {
 
   const menuItems = [
     { text: 'Home', path: '/' },
+    { text: 'KI-Automatisierung', path: '/automatisierung-fuer-kmu' },
+    { text: 'IT-Betreuung', path: '/it-betreuung-kmu' },
     { text: 'Leistungen', path: '/services' },
     { text: 'Ratgeber', path: '/ratgeber' },
     { text: 'Über uns', path: '/ueber-uns' },
@@ -131,14 +136,16 @@ const Navbar = () => {
           {/* Desktop menu */}
           {!isMobile && (
             <Box sx={{ display: 'flex', alignItems: 'center' }}>
-              {menuItems.map((item) => (
+              {/* Am Desktop führt das Logo zur Startseite, darum ohne «Home» */}
+              {menuItems.filter((item) => item.path !== '/').map((item) => (
                 <Button
                   key={item.text}
                   color="primary"
                   component={RouterLink}
                   to={item.path}
                   sx={{ 
-                    mx: 1,
+                    mx: 0.75,
+                    whiteSpace: 'nowrap',
                     fontWeight: 600,
                     ...(weiss && { color: activeRoute(item.path) ? '#fff' : 'rgba(255,255,255,0.82)', '&:hover': { color: '#fff' } }),
                     position: 'relative',
@@ -198,6 +205,7 @@ const Navbar = () => {
                   borderRadius: 0,
                   boxShadow: 'none',
                   fontWeight: 700,
+                  whiteSpace: 'nowrap',
                   '&:hover': { boxShadow: 'none' },
                 }}
               >
@@ -302,6 +310,8 @@ const Navbar = () => {
                   }}
                 >
                   {item.text === 'Home' && <HomeIcon />}
+                  {item.text === 'KI-Automatisierung' && <AutoAwesomeIcon />}
+                  {item.text === 'IT-Betreuung' && <ComputerIcon />}
                   {item.text === 'Leistungen' && <CodeIcon />}
                   {item.text === 'Ratgeber' && <ArticleIcon />}
                   {item.text === 'Über uns' && <InfoOutlinedIcon />}

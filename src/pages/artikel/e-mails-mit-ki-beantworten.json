@@ -1,13 +1,16 @@
 {
   "pfad": "/ratgeber/e-mails-mit-ki-beantworten",
-  "bild": {"id": "photo-1602016736566-7ed6a58894bd", "alt": "Hände tippen auf einem Laptop"},
+  "bild": {
+    "id": "photo-1602016736566-7ed6a58894bd",
+    "alt": "Hände tippen auf einem Laptop"
+  },
   "kategorie": "Automatisierung",
   "datum": "2026-11-03",
   "lesezeit": 7,
   "titel": "E-Mails mit KI beantworten: So geht es sicher im KMU",
   "seo": {
-    "titel": "E-Mails mit KI automatisch beantworten: Anleitung für KMU | MAPSOL",
-    "beschreibung": "E-Mails mit ChatGPT oder Copilot beantworten: welche Wege es gibt, was der Schweizer Datenschutz verlangt und wie Sie typische Fehler vermeiden. Für KMU."
+    "titel": "E-Mails mit KI automatisch beantworten: Anleitung & Beispiel für KMU | MAPSOL",
+    "beschreibung": "E-Mail-Automatisierung mit KI für KMU: ein durchgerechnetes Beispiel, welche Werkzeuge es gibt (Outlook, n8n, Make) und was der Schweizer Datenschutz verlangt."
   },
   "einleitung": "Ein grosser Teil der Büroarbeit in einem KMU sind E-Mails: Anfragen, Terminwünsche, Rückfragen zu Rechnungen. Viele davon ähneln sich. KI kann hier viel Zeit sparen, aber nur, wenn sie richtig eingerichtet ist. Hier lesen Sie, welche Wege es gibt, was sich lohnt und worauf Sie beim Datenschutz achten müssen.",
   "kurzfassung": [
@@ -36,11 +39,27 @@
         "Je nachdem, wie viel die KI selbst tun soll, gibt es drei Stufen. Für die meisten KMU ist die mittlere die richtige: Sie spart viel Zeit, und trotzdem geht keine Antwort ungeprüft hinaus."
       ],
       "tabelle": {
-        "kopf": ["Weg", "So funktioniert es", "Geeignet für"],
+        "kopf": [
+          "Weg",
+          "So funktioniert es",
+          "Geeignet für"
+        ],
         "zeilen": [
-          ["Selbst kopieren", "Sie kopieren eine E-Mail in ein KI-Tool und lassen sich eine Antwort vorschlagen.", "Gelegentliche, schwierige Antworten"],
-          ["Entwurf automatisch", "Neue Mails werden erkannt, die KI legt einen Antwortentwurf in Ihr Postfach. Sie prüfen und senden.", "Die meisten KMU"],
-          ["Vollautomatisch", "Die KI antwortet ohne Prüfung.", "Nur einfache Bestätigungen mit festem Text"]
+          [
+            "Selbst kopieren",
+            "Sie kopieren eine E-Mail in ein KI-Tool und lassen sich eine Antwort vorschlagen.",
+            "Gelegentliche, schwierige Antworten"
+          ],
+          [
+            "Entwurf automatisch",
+            "Neue Mails werden erkannt, die KI legt einen Antwortentwurf in Ihr Postfach. Sie prüfen und senden.",
+            "Die meisten KMU"
+          ],
+          [
+            "Vollautomatisch",
+            "Die KI antwortet ohne Prüfung.",
+            "Nur einfache Bestätigungen mit festem Text"
+          ]
         ]
       }
     },
@@ -64,6 +83,19 @@
       "hinweis": "Dieser Ratgeber ersetzt keine Rechtsberatung. Bei besonders heiklen Daten, etwa in Arztpraxen oder Treuhandbüros, lohnt sich eine Abklärung mit einer Fachperson. Die Bedingungen der Anbieter ändern sich, prüfen Sie sie vor dem Start."
     },
     {
+      "titel": "Beispiel: So läuft eine Terminanfrage durch",
+      "absaetze": [
+        "Ein typischer Fall aus dem Alltag: Eine Kundin schreibt «Haben Sie nächste Woche am Dienstag noch einen Termin frei?». Ohne Automatisierung öffnet jemand die Mail, schaut in den Kalender und tippt eine Antwort. Mit KI läuft es so:"
+      ],
+      "liste": [
+        "Die Mail kommt an. Das Automatisierungs-Werkzeug erkennt: Das ist eine Terminanfrage, keine Reklamation.",
+        "Es schaut im Kalender nach freien Zeiten am Dienstag.",
+        "Die KI schreibt einen Entwurf mit zwei konkreten Vorschlägen, in Ihrem Ton und mit Ihrer Signatur.",
+        "Der Entwurf liegt in Outlook bereit. Jemand aus dem Team liest ihn, passt bei Bedarf etwas an und sendet.",
+        "Aus mehreren Minuten pro Mail werden so wenige Sekunden zum Prüfen."
+      ]
+    },
+    {
       "titel": "So starten Sie in drei Schritten",
       "liste": [
         "Eine Art von E-Mail auswählen, die oft vorkommt, zum Beispiel Terminanfragen.",
@@ -84,13 +116,39 @@
   "cta": {
     "titel": "Soll Ihr Postfach mitdenken?",
     "text": "Im kostenlosen Erstgespräch schaue ich mir an, welche E-Mails bei Ihnen am meisten Zeit kosten, und sage Ihnen ehrlich, ob sich eine Automatisierung lohnt.",
-    "link": {"text": "KI-Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"}
+    "link": {
+      "text": "KI-Automatisierung für KMU",
+      "pfad": "/automatisierung-fuer-kmu"
+    }
   },
   "faqs": [
-    {"q": "Kann ChatGPT meine E-Mails automatisch beantworten?", "a": "Nicht direkt aus dem Postfach. Dafür wird Ihr E-Mail-Konto mit einem Automatisierungs-Werkzeug verbunden, das neue Mails an ein KI-Modell weitergibt und die Antwort als Entwurf zurücklegt."},
-    {"q": "Ist das mit dem Schweizer Datenschutz erlaubt?", "a": "Ja, wenn die Dienste sorgfältig gewählt sind, die Daten angemessen geschützt sind und Sie in der Datenschutzerklärung darüber informieren. Heikle Daten wie Gesundheitsangaben brauchen besondere Vorsicht."},
-    {"q": "Was kostet so eine Automatisierung?", "a": "Die laufenden Kosten für das KI-Modell sind bei einigen hundert E-Mails pro Monat meist gering. Der grössere Teil ist die einmalige Einrichtung, die sich nach der Anzahl Programme und Sonderfälle richtet."},
-    {"q": "Sendet die KI dann einfach ohne mich?", "a": "Nur wenn Sie das wollen. Für die meisten Fälle empfehle ich Entwürfe, die ein Mensch freigibt. Vollautomatisch laufen nur einfache Bestätigungen mit festem Text."},
-    {"q": "Funktioniert das auch mit Outlook und Microsoft 365?", "a": "Ja. Outlook und Microsoft 365 lassen sich über die Schnittstellen von Microsoft anbinden, Gmail und andere Postfächer ebenso."}
+    {
+      "q": "Kann ChatGPT meine E-Mails automatisch beantworten?",
+      "a": "Nicht direkt aus dem Postfach. Dafür wird Ihr E-Mail-Konto mit einem Automatisierungs-Werkzeug verbunden, das neue Mails an ein KI-Modell weitergibt und die Antwort als Entwurf zurücklegt."
+    },
+    {
+      "q": "Ist das mit dem Schweizer Datenschutz erlaubt?",
+      "a": "Ja, wenn die Dienste sorgfältig gewählt sind, die Daten angemessen geschützt sind und Sie in der Datenschutzerklärung darüber informieren. Heikle Daten wie Gesundheitsangaben brauchen besondere Vorsicht."
+    },
+    {
+      "q": "Was kostet so eine Automatisierung?",
+      "a": "Die laufenden Kosten für das KI-Modell sind bei einigen hundert E-Mails pro Monat meist gering. Der grössere Teil ist die einmalige Einrichtung, die sich nach der Anzahl Programme und Sonderfälle richtet."
+    },
+    {
+      "q": "Sendet die KI dann einfach ohne mich?",
+      "a": "Nur wenn Sie das wollen. Für die meisten Fälle empfehle ich Entwürfe, die ein Mensch freigibt. Vollautomatisch laufen nur einfache Bestätigungen mit festem Text."
+    },
+    {
+      "q": "Funktioniert das auch mit Outlook und Microsoft 365?",
+      "a": "Ja. Outlook und Microsoft 365 lassen sich über die Schnittstellen von Microsoft anbinden, Gmail und andere Postfächer ebenso."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Copilot und einer E-Mail-Automatisierung?",
+      "a": "Copilot hilft beim Formulieren, wenn Sie eine Mail offen haben. Eine Automatisierung arbeitet im Hintergrund: Sie sortiert neue Mails, holt Angaben aus Kalender oder Buchhaltung und legt fertige Entwürfe bereit, bevor jemand die Mail öffnet."
+    },
+    {
+      "q": "Wie lange dauert die Einrichtung?",
+      "a": "Für eine einzelne Art von E-Mail, zum Beispiel Terminanfragen, reichen oft wenige Tage inklusive Test. Wichtig ist eine Testphase, in der alle Entwürfe geprüft werden, bevor das Team sich darauf verlässt."
+    }
   ]
 }

@@ -1,6 +1,6 @@
 # MAPSOL
 
-> MAPSOL ist das Einzelunternehmen von Mark-Antonio Bosnjak in Neftenbach bei Winterthur (Kanton Zürich). Angebot für KMU in der Deutschschweiz: KI- und Prozessautomatisierung (Belege, E-Mails, Offerten, Anfragen; verbunden mit Bexio, Outlook, Excel), Websites, SEO und Google-Unternehmensprofil. Gelernter Applikationsentwickler EFZ, Informatikstudium HF, arbeitet seit 2022 mit KI.
+> MAPSOL ist das Einzelunternehmen von Mark-Antonio Bosnjak in Neftenbach bei Winterthur (Kanton Zürich). Angebot für KMU in der Deutschschweiz: KI- und Prozessautomatisierung (Belege, E-Mails, Offerten, Anfragen; verbunden mit Bexio, Outlook, Excel), Software nach Mass (Buchungstools, Dashboards, Kundenportale), IT-Betreuung für KMU und Arztpraxen sowie Websites als Ergänzung. Gelernter Applikationsentwickler EFZ, Informatikstudium HF, arbeitet seit 2022 mit KI.
 
 Kontakt: Winterthurstrasse 74, 8413 Neftenbach · 076 310 15 12 · contact@mapsol.ch · https://www.mapsol.ch/kontakt
 
@@ -11,8 +11,8 @@ Kontakt: Winterthurstrasse 74, 8413 Neftenbach · 076 310 15 12 · contact@mapso
 - [Rechnungen automatisch auslesen](https://www.mapsol.ch/rechnungen-automatisch-auslesen): Belege mit KI erfassen für Bexio, Abacus oder Excel, mit menschlicher Freigabe
 - [KI-Chatbot für die Website](https://www.mapsol.ch/ki-chatbot-website): antwortet aus eigenen Inhalten, übergibt an einen Menschen
 - [Software-Entwicklung für KMU](https://www.mapsol.ch/software-entwicklung-kmu): interne Tools, Kundenportale, Buchungssysteme, Dashboards, Schnittstellen
+- [IT-Betreuung für KMU und Praxen](https://www.mapsol.ch/it-betreuung-kmu): externe IT-Ansprechperson für Geräte, Zugänge, Netzwerk und Microsoft 365
 - [Website erstellen lassen](https://www.mapsol.ch/website-erstellen-lassen): ab CHF 999
-- [Webdesign Winterthur](https://www.mapsol.ch/webdesign-winterthur): Websites für KMU in Winterthur und Umgebung
 - [SEO für KMU](https://www.mapsol.ch/seo-fuer-kmu)
 - [Google-Unternehmensprofil einrichten lassen](https://www.mapsol.ch/google-unternehmensprofil-einrichten-lassen)
 - [Kostenloser Website-Check](https://www.mapsol.ch/website-check)

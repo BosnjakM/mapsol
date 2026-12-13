@@ -2,14 +2,14 @@
   "pfad": "/automatisierung-fuer-kmu",
   "bild": {"id": "photo-1570215171424-f74325192b55", "alt": "Arbeitsplatz mit Laptop, auf dem eine Auswertung läuft"},
   "seo": {
-    "titel": "KI-Automatisierung für KMU in der Schweiz | MAPSOL",
-    "beschreibung": "KI- und Prozessautomatisierung für Schweizer KMU: Belege, E-Mails, Offerten und Anfragen laufen von selbst, verbunden mit Bexio, Outlook und Excel. Fixpreis pro Ablauf.",
+    "titel": "Prozessautomatisierung mit KI für KMU in der Schweiz | MAPSOL",
+    "beschreibung": "Prozesse und Workflows im KMU automatisieren: Belege, E-Mails, Offerten und Anfragen laufen von selbst, mit KI, Bexio, Outlook und Excel. Fixpreis pro Ablauf.",
     "breadcrumb": "KI-Automatisierung für KMU",
     "serviceType": "KI-Automatisierung und Prozessautomatisierung für KMU"
   },
   "hero": {
-    "kicker": "KI-Automatisierung für KMU",
-    "titel": "KI-Automatisierung für KMU –",
+    "kicker": "Prozess- und KI-Automatisierung für KMU",
+    "titel": "Prozessautomatisierung mit KI für KMU –",
     "akzent": "die im Alltag wirklich läuft.",
     "untertitel": "Ich verbinde Bexio, Outlook, Excel und Ihre anderen Programme mit KI. Belege, E-Mails, Offerten und Anfragen erledigen sich im Hintergrund. Ihr Team prüft nur noch dort, wo es darauf ankommt.",
     "cta": "Kostenloses Erstgespräch",
@@ -68,6 +68,13 @@
     "titel": "Was Sie über KI-Automatisierung wissen sollten",
     "abschnitte": [
       {
+        "titel": "Workflow-Automatisierung: was sich im KMU eignet",
+        "text": [
+          "Ein Workflow ist eine feste Reihenfolge von Schritten, zum Beispiel: Anfrage kommt an, Kontakt wird angelegt, Kunde bekommt eine Bestätigung, Sie bekommen eine Nachricht. Solche Abläufe eignen sich gut, weil sie oft vorkommen und immer gleich sind.",
+          "Typisch im KMU sind: Anfrage bis Antwort, Offerte bis Rechnung, Termin bis Erinnerung und offene Rechnung bis Zahlungserinnerung. Am besten beginnen Sie mit dem Ablauf, der am häufigsten von Hand gemacht wird."
+        ]
+      },
+      {
         "titel": "KI ist nicht dasselbe wie Automatisierung",
         "text": [
           "Eine Automatisierung verbindet Programme nach festen Regeln: Kommt eine Anfrage, wird ein Kontakt angelegt. KI kommt dort dazu, wo Texte oder Dokumente verstanden werden müssen, zum Beispiel beim Auslesen einer Rechnung oder beim Formulieren einer Antwort.",
@@ -113,8 +120,9 @@
     {"titel": "Umsetzung und Test", "text": "Ich baue den Ablauf, teste ihn mit echten Fällen und zeige Ihrem Team, wie er funktioniert."},
     {"titel": "Live und betreut", "text": "Der Ablauf läuft. Ich bleibe Ihre Ansprechperson für Anpassungen und den nächsten Schritt."}
   ],
-  "faqTitel": "Häufige Fragen zur KI-Automatisierung",
+  "faqTitel": "Häufige Fragen zur Prozess- und KI-Automatisierung",
   "faqs": [
+    {"q": "Welche Prozesse kann ein KMU automatisieren?", "a": "Alles, was regelmässig gleich abläuft: Anfragen erfassen und bestätigen, Offerten und Rechnungen vorbereiten, Belege ablegen, an Termine erinnern, Daten zwischen Programmen übertragen und Berichte erstellen."},
     {"q": "Was kostet eine KI-Automatisierung?", "a": "Pro Ablauf gibt es einen festen Preis. Er hängt davon ab, wie viele Programme beteiligt sind und wie viele Sonderfälle es gibt. Im kostenlosen Erstgespräch schätzen wir das ab, danach bekommen Sie eine Offerte, bevor etwas gebaut wird."}, {"q": "Was ist der Unterschied zwischen Prozessautomatisierung und KI-Automatisierung?", "a": "Prozessautomatisierung heisst, dass wiederkehrende Abläufe nach festen Regeln automatisch laufen, zum Beispiel eine Rechnung, die nach Zahlungseingang abgelegt wird. KI-Automatisierung geht einen Schritt weiter: Die KI liest auch unstrukturierte Inhalte wie E-Mails oder PDF-Belege und bereitet sie auf. In der Praxis kombiniere ich beides: feste Regeln, wo es klar ist, KI, wo Text verstanden werden muss."},
     {"q": "Brauche ich dafür neue Software?", "a": "Meistens nicht. Ich verbinde die Programme, die Sie schon nutzen, zum Beispiel Bexio, Outlook, Excel oder Ihren Shop."},
     {"q": "Ist das mit dem Schweizer Datenschutz vereinbar?", "a": "Das Datenschutzgesetz gilt auch für KI. Darum kläre ich vor dem Start, welche Daten wohin gehen, und wähle Dienste und Einstellungen, die dazu passen. Heikle Daten wie Gesundheitsangaben behandeln wir besonders vorsichtig oder lassen sie ganz weg."},

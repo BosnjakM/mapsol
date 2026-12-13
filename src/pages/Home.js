@@ -64,28 +64,28 @@ const Home = () => {
   return (
     <div className={`m-root${mode === 'light' ? ' ist-hell' : ''}`}>
       <Helmet>
-        <title>KI-Automatisierung für KMU in Winterthur & Zürich | MAPSOL</title>
+        <title>KI-Automatisierung, Software & IT für KMU | Winterthur & Zürich | MAPSOL</title>
         <meta 
           name="description" 
-          content="KI-Automatisierung und Websites für KMU: Belege, E-Mails und Anfragen laufen von selbst. Vom gelernten Informatiker aus Neftenbach bei Winterthur." 
+          content="KI-Automatisierung, Software und IT-Betreuung für KMU: Belege, E-Mails und Anfragen laufen von selbst. Vom gelernten Informatiker aus Neftenbach bei Winterthur." 
         />
         <meta 
           name="keywords" 
-          content="KI-Automatisierung, KI-Beratung, Prozessautomatisierung, Website erstellen lassen, KMU, Winterthur, Zürich" 
+          content="KI-Automatisierung, KI-Agentur, Software für KMU, IT-Betreuung, Prozessautomatisierung, Winterthur, Zürich" 
         />
         
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.mapsol.ch/" />
-        <meta property="og:title" content="KI-Automatisierung für KMU in Winterthur & Zürich | MAPSOL" />
-        <meta property="og:description" content="KI-Automatisierung und Websites für KMU: Belege, E-Mails und Anfragen laufen von selbst. Vom gelernten Informatiker aus Neftenbach bei Winterthur." />
+        <meta property="og:title" content="KI-Automatisierung, Software & IT für KMU | Winterthur & Zürich | MAPSOL" />
+        <meta property="og:description" content="KI-Automatisierung, Software und IT-Betreuung für KMU: Belege, E-Mails und Anfragen laufen von selbst. Vom gelernten Informatiker aus Neftenbach bei Winterthur." />
         <meta property="og:image" content="https://www.mapsol.ch/og-image.jpg" />
         
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content="https://www.mapsol.ch/" />
-        <meta name="twitter:title" content="KI-Automatisierung für KMU in Winterthur & Zürich | MAPSOL" />
-        <meta name="twitter:description" content="KI-Automatisierung und Websites für KMU: Belege, E-Mails und Anfragen laufen von selbst. Vom gelernten Informatiker aus Neftenbach bei Winterthur." />
+        <meta name="twitter:title" content="KI-Automatisierung, Software & IT für KMU | Winterthur & Zürich | MAPSOL" />
+        <meta name="twitter:description" content="KI-Automatisierung, Software und IT-Betreuung für KMU: Belege, E-Mails und Anfragen laufen von selbst. Vom gelernten Informatiker aus Neftenbach bei Winterthur." />
         <meta name="twitter:image" content="https://www.mapsol.ch/og-image.jpg" />
         
         {/* Canonical URL */}
@@ -97,7 +97,7 @@ const Home = () => {
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
             "name": "MAPSOL",
-            "description": "KI-Automatisierung und Websites für KMU in Winterthur, Zürich und der Deutschschweiz",
+            "description": "KI-Automatisierung, Software und IT-Betreuung für KMU in Winterthur, Zürich und der Deutschschweiz",
             "url": "https://www.mapsol.ch",
             "telephone": "+41-76-310-15-12",
             "address": {
@@ -152,7 +152,7 @@ const Home = () => {
             <span className="m-w" style={{ '--i': 2 }}><span>Mehr</span></span>{' '}
             <span className="m-w" style={{ '--i': 3 }}><span className="m-verlauf">Informatik.</span></span>
           </p>
-          <h1 className="m-lead m-hero-lead">KI-Automatisierung, Software und Websites für KMU in Winterthur und Zürich. Vom gelernten Informatiker aus Neftenbach.</h1>
+          <h1 className="m-lead m-hero-lead">KI-Automatisierung, Software und IT-Betreuung für KMU in Winterthur und Zürich. Vom gelernten Informatiker aus Neftenbach.</h1>
           <div className="m-hero-unten">
             <RouterLink className="m-tlink m-tlink-gross" to="/kontakt">Erstgespräch vereinbaren <span className="m-pfeil" aria-hidden="true">→</span></RouterLink>
             <ZuerichZeit />

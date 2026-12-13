@@ -78,17 +78,17 @@ const LINIENFARBE = { 1: '#FF5500', 2: '#0088FF', 3: 'var(--fg)', 4: '#7C828C' }
 const BADGE_SCHRIFT = { 1: '#0A0A0F', 2: '#0A0A0F', 3: 'var(--bg)', 4: '#0A0A0F' };
 
 const STATIONEN = [
-  ['Website', 380, 40, 'r', 1], ['Google', 380, 150, 'r', 1], ['Anfrage', 380, 390, 'r', 1], ['Neuer Kunde', 700, 520, 't', 1],
+  ['Buchungstool', 380, 40, 'r', 1], ['Dashboard', 380, 150, 'r', 1], ['Website', 380, 390, 'r', 1], ['Kundenportal', 700, 520, 't', 1],
   ['Outlook', 56, 280, 't', 2], ['Excel', 200, 280, 't', 2], ['Bexio', 540, 280, 'b', 2], ['Eigene Software', 610, 210, 'r', 2], ['Shop', 680, 50, 'r', 2],
-  ['Ihr Team', 140, 40, 'l', 3], ['Einrichten', 260, 160, 'l', 3], ['Einführung', 500, 400, 'r', 3], ['Im Alltag', 560, 460, 'r', 3],
+  ['Ihr Team', 140, 40, 'l', 3], ['Geräte', 260, 160, 'l', 3], ['Zugänge', 500, 400, 'r', 3], ['Netzwerk', 560, 460, 'r', 3],
   ['Suche', 56, 520, 't', 4], ['Bewertungen', 140, 520, 'b', 4], ['KI-Suche', 240, 420, 'r', 4],
 ];
 
 const LINIEN = [
   { n: 2, titel: 'KI-Automatisierung & Schnittstellen', to: '/automatisierung-fuer-kmu', text: 'Ich verbinde Bexio, Outlook, Excel oder Ihren Shop mit KI, damit Belege, Mails und Anfragen nicht mehr von Hand bearbeitet werden.' },
-  { n: 1, titel: 'Websites, die auffallen', to: '/website-erstellen-lassen', text: 'Ich gestalte und baue Ihren Auftritt so, dass er hängen bleibt und aus Besuchern Anfragen werden.' },
-  { n: 3, titel: 'Einführung & Betreuung', to: '/services#training', text: 'Ich richte alles ein, zeige Ihrem Team, wie es funktioniert, und bleibe danach Ihre Ansprechperson.' },
-  { n: 4, titel: 'Sichtbarkeit', to: '/seo-fuer-kmu', text: 'SEO, Google-Profil und Werbung, damit man Sie findet, auch in KI-Suchen wie ChatGPT.' },
+  { n: 1, titel: 'Software nach Mass', to: '/software-entwicklung-kmu', text: 'Buchungstools, Dashboards und kleine Programme, die Ihr Team selbst bedient. Wenn nötig mit Website dazu.' },
+  { n: 3, titel: 'IT-Betreuung', to: '/it-betreuung-kmu', text: 'Geräte, Zugänge, Netzwerk und Microsoft 365: Ich halte Ihre IT am Laufen und bin Ihre Ansprechperson, wenn etwas klemmt.' },
+  { n: 4, titel: 'Sichtbarkeit', to: '/seo-fuer-kmu', text: 'SEO und Google-Profil, damit man Sie findet, auch in KI-Suchen wie ChatGPT.' },
 ];
 
 const Badge = ({ n }) => (
@@ -104,7 +104,7 @@ export const Liniennetz = () => {
   return (
     <section className="m-sek" id="leistungen">
       <div className="m-wrap m-raster">
-        <Kopf nr="02" label="Was ich mache" text="Vier Leistungen, die zusammenhängen: Die Website holt die Kunden, die Automatisierung erledigt danach die Arbeit.">
+        <Kopf nr="02" label="Was ich mache" text="Vier Leistungen, die zusammenhängen: KI und Software nehmen Ihrem Team Arbeit ab, die IT-Betreuung hält alles am Laufen.">
           Alles läuft bei mir <span className="m-verlauf">zusammen.</span>
         </Kopf>
         <div className="m-netz">
@@ -179,7 +179,7 @@ export const Vertrauen = () => (
         <a className="m-tlink" href={GOOGLE_BEWERTUNGEN} target="_blank" rel="noopener noreferrer">Bewertungen ansehen <span className="m-pfeil" aria-hidden="true">→</span></a>
       </div>
       <div className="m-werkzeuge">
-        <span className="m-label">MAPSOL für KI, Automatisierung und Web</span>
+        <span className="m-label">MAPSOL für KI, Software und IT</span>
         <ul className="m-tools">
           {WERKZEUGE.map(([name, Logo]) => (
             <li key={name} className={Logo ? undefined : 'ohne-logo'}>
@@ -300,7 +300,7 @@ export const Anbindungen = () => (
 /* ---------- Ablauf: vier Schritte ---------- */
 export const SCHRITTE = [
   ['Wir reden', 'Kostenlos und unverbindlich. Sie erzählen mir, wo Sie online und im Alltag Zeit verlieren.'],
-  ['Ich zeige Ihnen einen Entwurf', 'Ihre neue Website oder der erste automatisierte Ablauf, an Ihren echten Daten. Bevor es grösser wird.'],
+  ['Ich zeige Ihnen einen Entwurf', 'Der erste automatisierte Ablauf oder ein erster Prototyp Ihres Tools, an Ihren echten Daten. Bevor es grösser wird.'],
   ['Ich setze um und führe Ihr Team ein', 'Aufschalten, verbinden, erklären. Keine Blackbox: Sie verstehen, was die Technik tut.'],
   ['Ich bleibe dran', 'Ich passe an und baue aus, wenn Ihr Geschäft wächst. Sie haben immer dieselbe Ansprechperson.'],
 ];
@@ -332,11 +332,11 @@ export const UeberMich = () => (
       </div>
       <div className="m-ueber-text">
         <h2 className="m-h2">Ich bin <span className="m-verlauf" style={{ whiteSpace: 'nowrap' }}>Mark-Antonio.</span></h2>
-        <p className="m-gross">Ich bin gelernter Applikationsentwickler, studiere Informatik HF und arbeite seit 2022 jeden Tag mit KI. Bei mir bekommen Sie Design und Technik aus einer Hand.</p>
+        <p className="m-gross">Ich bin gelernter Applikationsentwickler, studiere Informatik HF und arbeite seit 2022 jeden Tag mit KI. Bei mir bekommen Sie KI, Software und IT aus einer Hand.</p>
         <ul className="m-punkte m-ueber-punkte">
           {['Applikationsentwickler EFZ', 'Studium Informatik HF', 'KI seit 2022', '4 Zertifikate'].map((p) => <li key={p}>{p}</li>)}
         </ul>
-        <p>Sie reden immer direkt mit mir, also mit der Person, die Ihre Website und Ihre Automatisierung auch baut. Ich erkläre, was die Technik tut, damit Ihr Team versteht, womit es arbeitet. Für grössere Webprojekte arbeite ich mit Laki Development zusammen.</p>
+        <p>Sie reden immer direkt mit mir, also mit der Person, die Ihre Software und Ihre Automatisierung auch baut. Ich erkläre, was die Technik tut, damit Ihr Team versteht, womit es arbeitet. Für grössere Webprojekte arbeite ich mit Laki Development zusammen.</p>
         <Team />
         <div className="m-links">
           <RouterLink className="m-tlink" to="/ueber-uns">Mehr über mich</RouterLink>
@@ -374,27 +374,27 @@ export const Kundenstimmen = () => {
 /* ---------- Fragen ---------- */
 const FRAGEN = [
   ['Brauchen wir dafür neue Software?', 'Meistens nicht. Ich verbinde die Programme, die Sie schon nutzen, zum Beispiel Bexio, Outlook oder Excel.'],
-  ['Was kostet das?', 'Das Erstgespräch ist kostenlos. Für eine Automatisierung bekommen Sie eine Offerte mit Fixpreis für den ersten Schritt, bevor etwas gebaut wird. Websites gibt es ab CHF 999 zum Fixpreis.'],
+  ['Was kostet das?', 'Das Erstgespräch ist kostenlos. Für eine Automatisierung oder ein eigenes Tool bekommen Sie eine Offerte mit Fixpreis für den ersten Schritt, bevor etwas gebaut wird. Bei der IT-Betreuung wissen Sie ebenfalls vorher, was es kostet.'],
   ['Was passiert mit unseren Daten?', 'Vor dem Start kläre ich mit Ihnen, welche Daten wohin gehen. Ich wähle die Dienste so, dass sie zum Schweizer Datenschutzgesetz passen.'],
   ['Was, wenn die KI einen Fehler macht?', 'Wo es darauf ankommt, prüft ein Mensch das Resultat, zum Beispiel bei Belegen oder Offerten. Die KI bereitet vor, Ihr Team entscheidet.'],
   ['Arbeiten Sie nur in Zürich?', 'Ich sitze in Neftenbach im Kanton Zürich. Gespräche und Termine gehen vor Ort oder per Video, in der ganzen Deutschschweiz.'],
 ];
 
-// Interne Links auf die Leistungsseiten (KI zuerst, Website als Ergänzung)
+// Interne Links auf die Leistungsseiten (KI, Software und IT)
 const LEISTUNG_LINKS = [
   ['/ki-automatisierung-winterthur', 'KI-Agentur Winterthur'],
   ['/ki-agentur-zuerich', 'KI-Agentur Zürich'],
   ['/rechnungen-automatisch-auslesen', 'Rechnungen automatisch auslesen'],
   ['/ki-chatbot-website', 'KI-Chatbot für die Website'],
   ['/software-entwicklung-kmu', 'Software für KMU'],
-  ['/webdesign-winterthur', 'Webdesign Winterthur'],
+  ['/it-betreuung-kmu', 'IT-Betreuung für KMU'],
 ];
 
 // Interne Links auf die stärksten Ratgeber (geben ihnen bei Google mehr Gewicht)
 const RATGEBER_LINKS = [
   ['/ratgeber/ki-automatisierung-kmu', 'KI-Automatisierung für KMU: Beispiele'],
-  ['/ratgeber/was-kostet-eine-website-schweiz', 'Was kostet eine Website in der Schweiz?'],
-  ['/ratgeber/website-wartung-schweiz', 'Website-Wartung: was dazugehört'],
+  ['/ratgeber/e-mails-mit-ki-beantworten', 'E-Mails mit KI beantworten'],
+  ['/ratgeber/bexio-automatisieren', 'Bexio automatisieren'],
   ['/ratgeber/website-gehackt', 'Website gehackt? Was jetzt zu tun ist'],
 ];
 

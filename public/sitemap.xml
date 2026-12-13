@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.mapsol.ch/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.mapsol.ch/services</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://www.mapsol.ch/automatisierung-fuer-kmu</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -182,13 +182,13 @@
   </url>
   <url>
     <loc>https://www.mapsol.ch/ki-automatisierung-winterthur</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.mapsol.ch/ratgeber/e-mails-mit-ki-beantworten</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -200,31 +200,31 @@
   </url>
   <url>
     <loc>https://www.mapsol.ch/ki-agentur-zuerich</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.mapsol.ch/rechnungen-automatisch-auslesen</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.mapsol.ch/ki-chatbot-website</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.mapsol.ch/software-entwicklung-kmu</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.mapsol.ch/webdesign-winterthur</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://www.mapsol.ch/it-betreuung-kmu</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

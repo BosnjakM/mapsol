@@ -11,6 +11,6 @@ import kiAgenturZuerich from './ki-agentur-zuerich.json';
 import rechnungenAuslesen from './rechnungen-automatisch-auslesen.json';
 import kiChatbot from './ki-chatbot-website.json';
 import softwareKmu from './software-entwicklung-kmu.json';
-import webdesignWinterthur from './webdesign-winterthur.json';
+import itBetreuung from './it-betreuung-kmu.json';
 
-export const LANDINGPAGES = [websiteErstellen, seoKmu, handwerker, googleProfil, arztpraxen, websiteCheck, automatisierung, kiWinterthur, kiAgenturZuerich, rechnungenAuslesen, kiChatbot, softwareKmu, webdesignWinterthur];
+export const LANDINGPAGES = [websiteErstellen, seoKmu, handwerker, googleProfil, arztpraxen, websiteCheck, automatisierung, kiWinterthur, kiAgenturZuerich, rechnungenAuslesen, kiChatbot, softwareKmu, itBetreuung];

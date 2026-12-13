@@ -22,16 +22,14 @@ const LEISTUNGEN = [
     ],
   },
   {
-    id: 'web',
-    bild: { id: 'photo-1610569171388-dd6e3d27e340', alt: 'Person arbeitet am Laptop an einer Website' },
-    titel: 'Websites, die',
-    akzent: 'auffallen.',
-    text: 'Ich gestalte und baue Ihren Auftritt so, dass er hängen bleibt und aus Besuchern Anfragen werden. Komplette KMU-Websites gibt es ab CHF 999 zum Fixpreis, in der Regel etwa zwei Wochen nach Erhalt Ihrer Inhalte online.',
-    liste: ['Individuelles Design, passend zu Ihrem Betrieb', 'Perfekt auf dem Handy und schnell geladen', 'Für Google und KI-Suchen aufgebaut', 'Kontaktformular, Offertanfrage oder Online-Termin', 'Hilfe bei Texten und Bildern', 'Wächst mit, zum Beispiel mit Automatisierung'],
+    id: 'it',
+    bild: { id: 'photo-1614064641938-3bbee52942c7', alt: 'Rotes Vorhängeschloss auf einer beleuchteten Laptop-Tastatur' },
+    titel: 'IT-Betreuung für',
+    akzent: 'KMU und Praxen.',
+    text: 'Kein eigener Informatiker im Haus? Ich kümmere mich um Geräte, Zugänge, Netzwerk und Programme und bin Ihre Ansprechperson, wenn etwas nicht mehr geht.',
+    liste: ['Verlorene Zugänge und Passwörter wiederherstellen', 'Mac, Windows und iPhone einrichten oder zurücksetzen', 'WLAN, Netzwerk und Drucker', 'Microsoft 365 und Google Workspace', 'Backups, die regelmässig getestet werden', 'Dokumentation, damit nichts an einer Person hängt'],
     links: [
-      { text: 'Website erstellen lassen', pfad: '/website-erstellen-lassen' },
-      { text: 'Webdesign Winterthur', pfad: '/webdesign-winterthur' },
-      { text: 'Kostenloser Website-Check', pfad: '/website-check' },
+      { text: 'IT-Betreuung für KMU', pfad: '/it-betreuung-kmu' },
     ],
   },
   {
@@ -44,6 +42,18 @@ const LEISTUNGEN = [
     links: [
       { text: 'Erstgespräch vereinbaren', pfad: '/kontakt' },
       { text: 'KI-Automatisierung in Winterthur & Zürich', pfad: '/ki-automatisierung-winterthur' },
+    ],
+  },
+  {
+    id: 'web',
+    bild: { id: 'photo-1610569171388-dd6e3d27e340', alt: 'Person arbeitet am Laptop an einer Website' },
+    titel: 'Websites',
+    akzent: 'als Ergänzung.',
+    text: 'Wenn zur Automatisierung oder zum Tool eine Website gehört, baue ich sie dazu, mit einem CMS, damit Sie Texte und Bilder selbst ändern können. Komplette KMU-Websites gibt es ab CHF 999 zum Fixpreis.',
+    liste: ['Individuelles Design, passend zu Ihrem Betrieb', 'Perfekt auf dem Handy und schnell geladen', 'Für Google und KI-Suchen aufgebaut', 'Kontaktformular, Offertanfrage oder Online-Termin', 'Hilfe bei Texten und Bildern', 'Wächst mit, zum Beispiel mit Automatisierung'],
+    links: [
+      { text: 'Website erstellen lassen', pfad: '/website-erstellen-lassen' },
+      { text: 'Kostenloser Website-Check', pfad: '/website-check' },
     ],
   },
   {
@@ -61,7 +71,7 @@ const LEISTUNGEN = [
 ];
 
 const FRAGEN = [
-  { q: 'Kann ich nur eine Leistung buchen?', a: 'Ja. Viele starten mit einer Website oder mit einem einzelnen Ablauf, der automatisch läuft. Ausbauen können Sie später, wenn es sich lohnt.' },
+  { q: 'Kann ich nur eine Leistung buchen?', a: 'Ja. Viele starten mit einem einzelnen Ablauf, der automatisch läuft, oder mit einem IT-Problem, das gelöst werden muss. Ausbauen können Sie später, wenn es sich lohnt.' },
   { q: 'Was kostet das?', a: 'Das Erstgespräch ist kostenlos. Websites gibt es ab CHF 999 zum Fixpreis. Für Automatisierungen bekommen Sie von mir eine Offerte für den ersten Schritt, bevor etwas gebaut wird.' },
   { q: 'Brauchen wir dafür neue Software?', a: 'Meistens nicht. Ich verbinde die Programme, die Sie schon nutzen, zum Beispiel Bexio, Outlook oder Excel.' },
   { q: 'Arbeiten Sie mit Partnern?', a: 'Für grössere Webprojekte, [Software nach Mass](https://www.laki-development.ch/software-automation?utm_source=mapsol&utm_medium=referral&utm_campaign=partner) und [Google Ads](https://www.laki-development.ch/google-ads-agentur?utm_source=mapsol&utm_medium=referral&utm_campaign=partner) arbeite ich mit Laki Development aus Winterthur zusammen. Ihre Ansprechperson bleibe trotzdem immer ich.' },
@@ -79,16 +89,16 @@ const BRANCHEN = [
 const Services = () => (
   <Seite>
     <Helmet>
-      <title>Leistungen: Websites, SEO & KI-Automatisierung für KMU | MAPSOL</title>
-      <meta name="description" content="MAPSOL Leistungen: KI-Automatisierung und Schnittstellen, Websites, Einführung und Betreuung sowie Sichtbarkeit bei Google. Für KMU in der Deutschschweiz." />
+      <title>Leistungen: KI-Automatisierung, Software & IT für KMU | MAPSOL</title>
+      <meta name="description" content="MAPSOL Leistungen: KI-Automatisierung und Schnittstellen, Software nach Mass, IT-Betreuung, Einführung und Websites als Ergänzung. Für KMU in der Deutschschweiz." />
       <link rel="canonical" href="https://www.mapsol.ch/services" />
     </Helmet>
 
     <SeitenKopf
       rubrik="Leistungen"
-      titel="Alles, was Ihr KMU online"
-      akzent="weiterbringt."
-      text="Ich verbinde Ihre Programme mit KI, baue Websites, die auffallen, und sorge dafür, dass man Sie findet. Alles aus einer Hand, mit einer Ansprechperson."
+      titel="KI, Software und IT"
+      akzent="aus einer Hand."
+      text="Ich verbinde Ihre Programme mit KI, baue Software, die Ihr Team selbst bedient, und halte Ihre IT am Laufen. Alles mit einer Ansprechperson."
       links={<><HauptLink /><TelefonLink /></>}
     />
 
@@ -117,11 +127,11 @@ const Services = () => (
       </div>
     </section>
 
-    <Abschnitt nr="05" label="So arbeite ich" titel="Klein anfangen." akzent="Sauber ausbauen.">
+    <Abschnitt nr="06" label="So arbeite ich" titel="Klein anfangen." akzent="Sauber ausbauen.">
       <Schritte eintraege={SCHRITTE.map(([titel, text]) => ({ titel, text }))} />
     </Abschnitt>
 
-    <Abschnitt nr="06" label="Fragen" titel="Gut zu wissen," akzent="bevor wir starten." getoent>
+    <Abschnitt nr="07" label="Fragen" titel="Gut zu wissen," akzent="bevor wir starten." getoent>
       <Fragen eintraege={FRAGEN} />
       <div className="m-versetzt">
         <Verwandt titel="Lösungen für Ihre Branche" eintraege={BRANCHEN} />
