@@ -33,6 +33,26 @@ const Ansprechpartner = ({ preis, cta }) => (
   </div>
 );
 
+// Eigenes Produkt: Bildschirmfotos (Handy und Computer) und Links zur Demo je Branche
+const Produkt = ({ produkt: p }) => (
+  <div className="m-produkt">
+    <figure className="m-produkt-handy">
+      <img src={p.handy.src} alt={p.handy.alt} width="780" height="1560" loading="lazy" decoding="async" />
+      <figcaption className="m-hinweis">{p.handy.text}</figcaption>
+    </figure>
+    <div className="m-produkt-computer">
+      <Foto id={p.computer.id} alt={p.computer.alt} sizes="(max-width: 860px) 92vw, 900px" />
+      <p className="m-hinweis">{p.computer.text}</p>
+      <h3>{p.demoTitel}</h3>
+      <ul className="m-produkt-demos">
+        {p.demos.map((x) => (
+          <li key={x.url}><a className="m-tlink" href={x.url} target="_blank" rel="noopener noreferrer">{x.text} <span className="m-pfeil" aria-hidden="true">↗</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </div>
+);
+
 const PremiumLanding = ({ daten: d }) => {
   const url = `https://www.mapsol.ch${d.pfad}`;
   const jsonLd = {
@@ -96,7 +116,7 @@ const PremiumLanding = ({ daten: d }) => {
         akzent={d.hero.akzent}
         text={d.hero.untertitel}
         punkte={d.hero.vorteile}
-        links={<><HauptLink>{d.hero.cta}</HauptLink><a className="m-tlink" href="#preis">Preis ansehen</a></>}
+        links={<><HauptLink>{d.hero.cta}</HauptLink>{d.produkt ? <a className="m-tlink" href="#demo">Demo ausprobieren</a> : <a className="m-tlink" href="#preis">Preis ansehen</a>}</>}
         neben={<Ansprechpartner preis={d.preis} cta={d.hero.cta} />}
       />
 
@@ -117,6 +137,12 @@ const PremiumLanding = ({ daten: d }) => {
             <Foto id={d.bild.id} alt={d.bild.alt} sizes="(max-width: 1312px) 100vw, 1312px" />
           </div>
         </div>
+      )}
+
+      {d.produkt && (
+        <Abschnitt id="demo" nr={nr()} label={d.produkt.eyebrow} titel={d.produkt.titel} text={d.produkt.text}>
+          <Produkt produkt={d.produkt} />
+        </Abschnitt>
       )}
 
       <Abschnitt nr={nr()} label={d.probleme.eyebrow || 'Ausgangslage'} titel={d.probleme.titel} text={d.probleme.text} getoent>

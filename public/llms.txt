@@ -11,6 +11,7 @@ Kontakt: Winterthurstrasse 74, 8413 Neftenbach · 076 310 15 12 · contact@mapso
 - [Rechnungen automatisch auslesen](https://www.mapsol.ch/rechnungen-automatisch-auslesen): Belege mit KI erfassen für Bexio, Abacus oder Excel, mit menschlicher Freigabe
 - [KI-Chatbot für die Website](https://www.mapsol.ch/ki-chatbot-website): antwortet aus eigenen Inhalten, übergibt an einen Menschen
 - [Software-Entwicklung für KMU](https://www.mapsol.ch/software-entwicklung-kmu): interne Tools, Kundenportale, Buchungssysteme, Dashboards, Schnittstellen
+- [MAPSOL Termine, Terminbuchungssystem für KMU](https://www.mapsol.ch/terminbuchungssystem): eigenes Buchungssystem ohne Gebühr pro Termin, CHF 900 Einrichtung und CHF 29 pro Monat
 - [IT-Betreuung für KMU und Praxen](https://www.mapsol.ch/it-betreuung-kmu): externe IT-Ansprechperson für Geräte, Zugänge, Netzwerk und Microsoft 365
 - [Website erstellen lassen](https://www.mapsol.ch/website-erstellen-lassen): ab CHF 999
 - [SEO für KMU](https://www.mapsol.ch/seo-fuer-kmu)

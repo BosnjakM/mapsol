@@ -425,8 +425,8 @@ a.m-direkt-feld:hover b{color:var(--blau)}
 /* Zwei Firmen, ein Team: Text links, zwei Personenkarten rechts */
 .m-duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
 .m-duo-karten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.m-person{background:var(--bg);border:1px solid var(--linie);overflow:hidden;display:flex;flex-direction:column}
-.m-person img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--linie)}
+.m-duo-karten .m-person{background:var(--bg);border:1px solid var(--linie);overflow:hidden;display:flex;flex-direction:column}
+.m-duo-karten .m-person img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--linie)}
 .m-person-text{padding:20px 20px 8px;display:flex;flex-direction:column;flex:1}
 .m-person-text h3{margin:8px 0 4px;font-size:21px;font-weight:800;letter-spacing:-.01em}
 .m-person-text > p{margin:0 0 12px;color:var(--leise);font-size:15px}
@@ -456,3 +456,17 @@ a.m-direkt-feld:hover b{color:var(--blau)}
 .m-pitch-bilder figcaption{margin-top:10px;color:var(--leise);font-size:14px}
 @media (max-width:900px){.m-pitch{grid-template-columns:1fr;gap:18px}.m-pitch-titel{margin-top:14px}}
 @media (max-width:560px){.m-pitch-bilder{grid-template-columns:1fr}}
+
+/* Eigenes Produkt: Handy-Bild links, Computer-Bild mit Demo-Links rechts */
+.m-produkt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:clamp(28px,3.4vw,56px);align-items:start}
+.m-produkt figure{margin:0}
+.m-produkt-handy img{display:block;width:100%;height:auto;border:1px solid var(--linie)}
+.m-produkt-computer .m-bildrahmen{border:1px solid var(--linie)}
+.m-produkt-computer .m-bildrahmen img{animation:none}
+.m-produkt-computer h3{margin:clamp(28px,3vw,44px) 0 14px}
+.m-produkt-demos{display:flex;flex-wrap:wrap;gap:10px 32px;list-style:none;margin:0;padding:0}
+@media (max-width:860px){
+  .m-produkt{grid-template-columns:minmax(0,1fr)}
+  .m-produkt-computer{order:-1}
+  .m-produkt-handy{max-width:280px}
+}

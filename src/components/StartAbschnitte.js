@@ -387,6 +387,7 @@ const LEISTUNG_LINKS = [
   ['/rechnungen-automatisch-auslesen', 'Rechnungen automatisch auslesen'],
   ['/ki-chatbot-website', 'KI-Chatbot für die Website'],
   ['/software-entwicklung-kmu', 'Software für KMU'],
+  ['/terminbuchungssystem', 'Terminbuchungssystem'],
   ['/it-betreuung-kmu', 'IT-Betreuung für KMU'],
 ];
 

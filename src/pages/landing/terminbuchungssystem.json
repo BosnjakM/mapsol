@@ -1,0 +1,126 @@
+{
+  "pfad": "/terminbuchungssystem",
+  "seo": {
+    "titel": "Terminbuchungssystem für KMU ohne Gebühr pro Termin | MAPSOL",
+    "beschreibung": "MAPSOL Termine: eigenes Terminbuchungssystem für Ihre Website. Keine Gebühr pro Termin, 30 Tage testen, CHF 900 Einrichtung und CHF 29 pro Monat.",
+    "breadcrumb": "Terminbuchungssystem",
+    "serviceType": "Terminbuchungssystem für KMU, Einrichtung und Betrieb"
+  },
+  "hero": {
+    "kicker": "MAPSOL Termine",
+    "titel": "Ihr eigenes Terminbuchungs\u00adsystem.",
+    "akzent": "Ohne Gebühr pro Termin.",
+    "untertitel": "Ihre Kundschaft bucht selbst auf Ihrer Website, auch am Abend und am Wochenende. Sie sehen alle Termine in einem Kalender. Von mir entwickelt, für Ihren Betrieb eingerichtet.",
+    "cta": "30 Tage testen",
+    "ctaKurz": "Testen",
+    "vorteile": ["Eigenes System, keine Plattform", "Keine Gebühr pro Termin", "Läuft auf dem Handy und am Computer"]
+  },
+  "produkt": {
+    "eyebrow": "Das Produkt",
+    "titel": "So sieht es aus",
+    "text": "Ihre Kundschaft bucht auf dem Handy oder am Computer, Sie behalten in der Verwaltung den Überblick. Alle Namen und Preise auf den Bildern sind erfunden.",
+    "handy": {"src": "/images/termine/buchung-handy.jpg", "alt": "Buchung auf dem Handy: Kalender mit freien Tagen und Zeiten eines Beispiel-Coiffeurs", "text": "Buchung auf dem Handy"},
+    "computer": {"id": "/images/termine/verwaltung-1920.jpg", "alt": "Verwaltung am Computer: Wochenansicht mit allen Terminen eines Beispiel-Coiffeurs", "text": "Verwaltung am Computer"},
+    "demoTitel": "Selbst ausprobieren, ohne Anmeldung",
+    "demos": [
+      {"text": "Coiffeur", "url": "https://mapsol-termine.vercel.app/?branche=coiffeur"},
+      {"text": "Garage", "url": "https://mapsol-termine.vercel.app/?branche=garage"},
+      {"text": "Physio", "url": "https://mapsol-termine.vercel.app/?branche=physio"},
+      {"text": "Arztpraxis", "url": "https://mapsol-termine.vercel.app/?branche=praxis"}
+    ]
+  },
+  "probleme": {
+    "eyebrow": "Ausgangslage",
+    "titel": "Termine am Telefon kosten Zeit",
+    "text": "Kommt Ihnen das bekannt vor?",
+    "liste": [
+      {"titel": "Das Telefon klingelt mitten in der Arbeit", "text": "Sie haben einen Kunden vor sich und müssen trotzdem abnehmen, um einen Termin zu suchen."},
+      {"titel": "Am Abend erreicht Sie niemand", "text": "Wer nach Feierabend einen Termin möchte, muss bis morgen warten oder sucht weiter."},
+      {"titel": "Termine werden vergessen", "text": "Ohne Erinnerung bleibt der Platz leer, und kurzfristig findet sich kaum Ersatz."},
+      {"titel": "Plattformen verdienen mit", "text": "Je nach Anbieter zahlen Sie pro Buchung, und Ihre Kundschaft bucht auf einer fremden Seite."}
+    ]
+  },
+  "leistungen": {
+    "eyebrow": "Funktionen",
+    "titel": "Was MAPSOL Termine kann",
+    "text": "Das Wichtige für den Alltag, ohne überladene Menüs.",
+    "liste": [
+      {"titel": "Online buchen", "text": "Leistung, Person, Tag und Zeit wählen, fertig. Es werden nur Zeiten angezeigt, die wirklich frei sind."},
+      {"titel": "Keine Doppelbuchungen", "text": "Jede Buchung wird beim Speichern nochmals geprüft, auch wenn zwei Personen gleichzeitig buchen."},
+      {"titel": "Bestätigung und Erinnerung", "text": "Ihre Kundschaft bekommt eine E-Mail mit Kalendereintrag und am Vortag eine Erinnerung. Der Versand läuft über Ihr eigenes Postfach."},
+      {"titel": "Selbst absagen und verschieben", "text": "Über einen persönlichen Link, bis zu der Frist, die Sie festlegen."},
+      {"titel": "Ihre Regeln", "text": "Öffnungszeiten, Pausen, Ferien, Dauer und Puffer je Leistung, mehrere Mitarbeitende und Vorlaufzeit."},
+      {"titel": "Telefon bleibt möglich", "text": "Wer lieber anruft, ruft an. Sie tragen den Termin selbst ein, und die Zeit ist online sofort belegt."}
+    ]
+  },
+  "flow": {
+    "eyebrow": "Einführung",
+    "titel": "In vier Schritten zur Online-Buchung",
+    "text": "Ihre Website bleibt, wie sie ist. Es kommt nur ein Knopf oder ein Buchungsfenster dazu.",
+    "schritte": [
+      {"titel": "Angaben schicken", "text": "Leistungen mit Dauer, Öffnungszeiten und wer welche Termine macht. Formlos per Mail oder am Telefon."},
+      {"titel": "Ich richte ein", "text": "Sie bekommen Ihr eigenes System mit Ihren Leistungen, Zeiten und Personen."},
+      {"titel": "30 Tage testen", "text": "Sie probieren es im Alltag aus und sagen mir, was nicht passt."},
+      {"titel": "Entscheiden", "text": "Passt es, läuft es weiter. Passt es nicht, schalte ich es ab, und Sie zahlen nichts."}
+    ],
+    "link": {"text": "Ratgeber: worauf es bei der Online-Terminbuchung ankommt", "pfad": "/ratgeber/online-terminbuchung-kmu"}
+  },
+  "ratgeber": {
+    "titel": "Gut zu wissen, bevor Sie sich entscheiden",
+    "abschnitte": [
+      {
+        "titel": "Für wen es passt",
+        "text": ["Für Betriebe, die Einzeltermine vergeben: Coiffeure, Kosmetik, Garagen, Physiotherapie, Praxen und Beratung. Für Tischreservationen oder Kurse mit vielen Teilnehmenden ist es nicht gemacht. Dafür gibt es bessere Lösungen, oder wir bauen etwas Eigenes: [Software für KMU](/software-entwicklung-kmu)."]
+      },
+      {
+        "titel": "Was es heute nicht kann",
+        "text": ["Erinnerungen gehen per E-Mail, nicht per SMS. Und das System gleicht sich nicht automatisch mit Outlook oder Google Kalender ab. Sie arbeiten im Kalender von MAPSOL Termine und können alle Termine als Datei exportieren. Wenn Sie eines davon brauchen, sagen Sie es mir vor dem Start."]
+      },
+      {
+        "titel": "Wo Ihre Daten liegen",
+        "text": ["Jeder Betrieb hat ein eigenes, getrenntes System. Die Daten liegen standardmässig auf einem Server in Frankfurt. Auf Wunsch kläre ich den Betrieb auf einem Server in der Schweiz mit Ihnen ab. Vergangene Termine werden automatisch gelöscht, standardmässig nach 90 Tagen. Öffentlich sichtbar sind nur belegte Zeiten, nie Namen."]
+      },
+      {
+        "titel": "Für Praxen",
+        "text": ["Patientinnen und Patienten geben bei der Buchung nur Kontaktangaben an. Ein Hinweis bittet sie, keine medizinischen Angaben zu machen. Mehr dazu auf der Seite [für Arztpraxen](/fuer-arztpraxen)."]
+      }
+    ]
+  },
+  "vertrauen": {
+    "titel": "Direkt vom",
+    "akzent": "Entwickler."
+  },
+  "preis": {
+    "label": "MAPSOL Termine",
+    "betrag": "CHF 29 / Monat",
+    "text": "Dazu einmalig CHF 900 für die Einrichtung. Beides wird erst fällig, wenn Sie sich nach den 30 Testtagen dafür entscheiden.",
+    "inklusive": ["Keine Gebühr pro Termin", "30 Tage testen, erst danach zahlen", "Einrichtung einmalig CHF 900", "Betrieb und Updates", "Mehrere Mitarbeitende möglich"],
+    "cta": "30 Tage testen"
+  },
+  "ablauf": [
+    {"titel": "Kurz melden", "text": "Per Formular, Mail oder Telefon. Ich sage Ihnen ehrlich, ob es zu Ihrem Betrieb passt."},
+    {"titel": "Einrichten", "text": "Sobald ich Ihre Angaben habe, richte ich alles ein und zeige Ihnen die Verwaltung."},
+    {"titel": "Auf Ihre Website", "text": "Der Knopf kommt auf Ihre bestehende Website. Das macht die Person, die sie betreut, oder ich."},
+    {"titel": "Testen und entscheiden", "text": "Nach 30 Tagen sehen Sie, wie viele Termine online gekommen sind."}
+  ],
+  "faqTitel": "Häufige Fragen zu MAPSOL Termine",
+  "faqs": [
+    {"q": "Was kostet das Terminbuchungssystem?", "a": "Die Einrichtung kostet einmalig CHF 900, der Betrieb CHF 29 pro Monat. Eine Gebühr pro Termin gibt es nicht. Die ersten 30 Tage testen Sie, ohne zu zahlen."},
+    {"q": "Brauche ich eine neue Website?", "a": "Nein. Das System lässt sich als Knopf oder als Buchungsfenster in Ihre bestehende Website einbauen. Auch ohne Website funktioniert es, dann verlinken Sie es zum Beispiel in Ihrem Google-Profil."},
+    {"q": "Können Kundinnen und Kunden weiterhin anrufen?", "a": "Ja. Termine vom Telefon tragen Sie in der Verwaltung ein. Die Zeit ist danach auch online belegt."},
+    {"q": "Gibt es Erinnerungen per SMS?", "a": "Im Moment gehen Erinnerungen per E-Mail, am Vortag des Termins. SMS ist nicht eingebaut, weil dafür Kosten pro Nachricht anfallen."},
+    {"q": "Funktioniert es mit mehreren Mitarbeitenden?", "a": "Ja. Jede Person hat eigene Arbeitstage und Leistungen. Ihre Kundschaft wählt eine Person aus oder nimmt die nächste freie. Die Verwaltung hat ein gemeinsames Login pro Betrieb."},
+    {"q": "Was passiert mit meinen Daten, wenn ich aufhöre?", "a": "Sie exportieren Ihre Termine als Datei, die sich mit Excel öffnen lässt. Danach lösche ich Ihr System."}
+  ],
+  "verwandt": [
+    {"name": "Ratgeber: Online-Terminbuchung für KMU", "pfad": "/ratgeber/online-terminbuchung-kmu"},
+    {"name": "Software-Entwicklung für KMU", "pfad": "/software-entwicklung-kmu"},
+    {"name": "Website für Coiffeure", "pfad": "/fuer-coiffeure"},
+    {"name": "Website für Garagen", "pfad": "/fuer-garagen"}
+  ],
+  "cta": {
+    "titel": "Testen Sie es mit",
+    "akzent": "Ihren eigenen Zeiten.",
+    "text": "Schicken Sie mir Ihre Leistungen und Öffnungszeiten. Danach entscheiden Sie im Alltag, ob es passt, nicht anhand einer Broschüre."
+  }
+}

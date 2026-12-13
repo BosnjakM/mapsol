@@ -12,5 +12,6 @@ import rechnungenAuslesen from './rechnungen-automatisch-auslesen.json';
 import kiChatbot from './ki-chatbot-website.json';
 import softwareKmu from './software-entwicklung-kmu.json';
 import itBetreuung from './it-betreuung-kmu.json';
+import terminbuchung from './terminbuchungssystem.json';
 
-export const LANDINGPAGES = [websiteErstellen, seoKmu, handwerker, googleProfil, arztpraxen, websiteCheck, automatisierung, kiWinterthur, kiAgenturZuerich, rechnungenAuslesen, kiChatbot, softwareKmu, itBetreuung];
+export const LANDINGPAGES = [websiteErstellen, seoKmu, handwerker, googleProfil, arztpraxen, websiteCheck, automatisierung, kiWinterthur, kiAgenturZuerich, rechnungenAuslesen, kiChatbot, softwareKmu, itBetreuung, terminbuchung];

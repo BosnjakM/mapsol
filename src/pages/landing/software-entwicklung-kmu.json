@@ -45,7 +45,7 @@
     "liste": [
       {"titel": "Interne Tools", "text": "Auftragslisten, Materialverwaltung, Einsatzplanung oder Checklisten, gebaut für die Art, wie Ihr Team arbeitet."},
       {"titel": "Kundenportale", "text": "Kunden sehen den Stand ihres Auftrags, laden Dokumente hoch oder bestätigen Offerten selbst."},
-      {"titel": "Buchungssysteme", "text": "Termine, Räume, Fahrzeuge oder Geräte online buchen, mit Bestätigung und Erinnerung.", "link": {"text": "Ratgeber: Online-Terminbuchung", "pfad": "/ratgeber/online-terminbuchung-kmu"}},
+      {"titel": "Buchungssysteme", "text": "Termine, Räume, Fahrzeuge oder Geräte online buchen, mit Bestätigung und Erinnerung.", "link": {"text": "MAPSOL Termine ansehen", "pfad": "/terminbuchungssystem"}},
       {"titel": "Dashboards", "text": "Die wichtigsten Zahlen aus Ihren Programmen auf einer Seite, aktuell und ohne Zusammenkopieren."},
       {"titel": "Schnittstellen", "text": "Ihre bestehenden Programme tauschen Daten direkt aus, zum Beispiel Bexio, Ihr Shop oder Ihre Website.", "link": {"text": "Automatisierung für KMU", "pfad": "/automatisierung-fuer-kmu"}},
       {"titel": "KI in Ihrer Software", "text": "Wo Texte oder Dokumente verstanden werden müssen, kommt KI dazu, etwa beim Auslesen von Belegen.", "link": {"text": "KI-Lösungen für KMU", "pfad": "/ki-agentur-zuerich"}}

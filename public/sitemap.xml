@@ -223,6 +223,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.mapsol.ch/terminbuchungssystem</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.mapsol.ch/it-betreuung-kmu</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>

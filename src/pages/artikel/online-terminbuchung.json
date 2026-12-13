@@ -88,8 +88,8 @@
     "titel": "Online-Buchung für Ihren Betrieb",
     "text": "Wir richten die Terminbuchung passend zu Ihren Abläufen ein – direkt in Ihrer Website, mit Erinnerungen.",
     "link": {
-      "text": "Beispiel: Fahrschulen",
-      "pfad": "/fuer-fahrschulen"
+      "text": "MAPSOL Termine ansehen",
+      "pfad": "/terminbuchungssystem"
     }
   },
   "faqs": [

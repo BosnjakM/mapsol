@@ -17,6 +17,7 @@ const SPALTEN = [
       { name: 'Rechnungen auslesen mit KI', pfad: '/rechnungen-automatisch-auslesen' },
       { name: 'KI-Chatbot für Websites', pfad: '/ki-chatbot-website' },
       { name: 'Software-Entwicklung für KMU', pfad: '/software-entwicklung-kmu' },
+      { name: 'MAPSOL Termine (Online-Buchung)', pfad: '/terminbuchungssystem' },
       { name: 'IT-Betreuung für KMU', pfad: '/it-betreuung-kmu' },
       { name: 'Website erstellen lassen', pfad: '/website-erstellen-lassen' },
       { name: 'SEO für KMU', pfad: '/seo-fuer-kmu' },

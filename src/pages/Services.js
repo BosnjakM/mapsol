@@ -18,6 +18,7 @@ const LEISTUNGEN = [
       { text: 'Rechnungen automatisch auslesen', pfad: '/rechnungen-automatisch-auslesen' },
       { text: 'KI-Chatbot für die Website', pfad: '/ki-chatbot-website' },
       { text: 'Software für KMU', pfad: '/software-entwicklung-kmu' },
+      { text: 'MAPSOL Termine: Terminbuchungssystem', pfad: '/terminbuchungssystem' },
       { text: 'Ratgeber: Bexio automatisieren', pfad: '/ratgeber/bexio-automatisieren' },
     ],
   },
