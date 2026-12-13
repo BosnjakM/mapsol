@@ -5,10 +5,12 @@ import emailjs from '@emailjs/browser';
 import { Seite, Reihen } from '../components/Seite';
 import { TELEFON, TELEFON_TEXT, FOTO } from '../components/premium';
 
-// Werte bleiben 'web' und 'automation', weil das Admin-Dashboard und die Mail-Vorlagen damit arbeiten
+// gespeichert: nur 'web' oder 'automation', weil das Admin-Dashboard und die Mail-Vorlagen damit arbeiten
 const LEISTUNGEN = [
-  { wert: 'automation', text: 'KI & Automatisierung' },
-  { wert: 'web', text: 'Website' },
+  { wert: 'automation', gespeichert: 'automation', text: 'KI & Automatisierung' },
+  { wert: 'software', gespeichert: 'automation', text: 'Software' },
+  { wert: 'it', gespeichert: 'automation', text: 'IT-Betreuung' },
+  { wert: 'web', gespeichert: 'web', text: 'Website' },
 ];
 
 const DANACH = [
@@ -25,7 +27,7 @@ const Kontakt = () => {
     email: '',
     phone: '',
     message: '',
-    service: 'automation' // web oder automation
+    service: 'automation' // Wert aus LEISTUNGEN
   });
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -56,7 +58,8 @@ const Kontakt = () => {
     const adminTemplateId = 'template_gvq1rpc'; // Benachrichtigung an contact@mapsol.ch (To Email fest im Template)
     const publicKey = 'KO9HWxyOS-h0kfPdY';
 
-    const leistungText = formData.service === 'web' ? 'Website' : 'KI & Automatisierung';
+    const leistung = LEISTUNGEN.find((l) => l.wert === formData.service) || LEISTUNGEN[0];
+    const leistungText = leistung.text;
     const betreff = formData.subject.trim() || `Anfrage ${leistungText}`;
     const nachricht = formData.message.trim() || 'Bitte rufen Sie mich zurück.';
 
@@ -66,7 +69,7 @@ const Kontakt = () => {
       phone: formData.phone || '',
       subject: betreff,
       message: nachricht,
-      service: formData.service,
+      service: leistung.gespeichert,
     };
 
     // Reihenfolge: 1. speichern, 2. Mail an Mark, 3. Bestätigung an den Kunden.
@@ -102,7 +105,7 @@ const Kontakt = () => {
     }
 
     // Bestätigung an den Kunden: schön, aber nicht nötig
-    emailjs.send(serviceId, kundenTemplateId, { ...anfrage, service: formData.service }, publicKey)
+    emailjs.send(serviceId, kundenTemplateId, anfrage, publicKey)
       .catch((kundenError) => console.error('Bestätigung an Kunden fehlgeschlagen:', kundenError));
 
     if (window.gtag) window.gtag('event', 'anfrage_gesendet', { leistung: formData.service, seite: window.location.pathname });
@@ -133,7 +136,7 @@ const Kontakt = () => {
 
               <fieldset className="m-wahl">
                 <legend>Wofür interessieren Sie sich?</legend>
-                <input type="hidden" name="service" value={formData.service} />
+                <input type="hidden" name="service" value={(LEISTUNGEN.find((l) => l.wert === formData.service) || LEISTUNGEN[0]).gespeichert} />
                 <div className="m-wahl-knoepfe">
                   {LEISTUNGEN.map((l) => (
                     <button
