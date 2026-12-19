@@ -64,6 +64,25 @@ const Navbar = () => {
     };
   }, [location.pathname]);
 
+  // Oben (nicht gescrollt) nimmt die Leiste die Farbe der Seite darunter an,
+  // damit sie nicht als grauer/weisser Balken absticht. Beim Scrollen bleibt sie wie bisher.
+  const [kopfFarbe, setKopfFarbe] = useState(null);
+  useEffect(() => {
+    const messen = () => {
+      const kopf = document.querySelector('header');
+      if (!kopf) return;
+      const unten = kopf.getBoundingClientRect().bottom + 2;
+      const farbe = document.elementsFromPoint(window.innerWidth / 2, unten)
+        .filter((el) => !kopf.contains(el))
+        .map((el) => getComputedStyle(el).backgroundColor)
+        .find((c) => c && c !== 'transparent' && !/rgba\(.*,\s*0\)$/.test(c));
+      setKopfFarbe(farbe || null);
+    };
+    const t1 = setTimeout(messen, 50);
+    const t2 = setTimeout(messen, 600);
+    return () => { clearTimeout(t1); clearTimeout(t2); };
+  }, [location.pathname, mode]);
+
   // Close drawer when route changes
   useEffect(() => {
     setIsOpen(false);
@@ -114,11 +133,11 @@ const Navbar = () => {
         elevation={8} 
         sx={{ 
           transition: 'all 0.3s ease',
-          backdropFilter: ueberVideo ? 'none' : 'saturate(180%) blur(16px)',
-          WebkitBackdropFilter: ueberVideo ? 'none' : 'saturate(180%) blur(16px)',
-          background: ueberVideo ? 'transparent' : (isDark ? 'rgba(10, 10, 15, 0.8)' : 'rgba(255, 255, 255, 0.78)'),
+          backdropFilter: ueberVideo || (!trigger && kopfFarbe) ? 'none' : 'saturate(180%) blur(16px)',
+          WebkitBackdropFilter: ueberVideo || (!trigger && kopfFarbe) ? 'none' : 'saturate(180%) blur(16px)',
+          background: ueberVideo ? 'transparent' : (!trigger && kopfFarbe ? kopfFarbe : (isDark ? 'rgba(10, 10, 15, 0.8)' : 'rgba(255, 255, 255, 0.78)')),
           borderBottom: '1px solid',
-          borderColor: ueberVideo ? 'rgba(255, 255, 255, 0.14)' : (isDark ? 'rgba(255, 255, 255, 0.06)' : 'rgba(15, 23, 42, 0.06)'),
+          borderColor: ueberVideo ? 'rgba(255, 255, 255, 0.14)' : (!trigger && kopfFarbe ? 'transparent' : (isDark ? 'rgba(255, 255, 255, 0.06)' : 'rgba(15, 23, 42, 0.06)')),
           boxShadow: trigger && !ueberVideo
             ? (isDark ? '0 8px 30px -12px rgba(0, 0, 0, 0.5)' : '0 8px 30px -14px rgba(15, 23, 42, 0.18)')
             : 'none',
